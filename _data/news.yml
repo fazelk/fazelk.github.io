@@ -1,0 +1,32 @@
+- date: "November 18, 2026"
+  text: St. John’s University named me an inaugural AI Faculty Fellow for a project on adaptive generative AI tutoring.
+  url: https://www.stjohns.edu/news-media/news/2026-11-18/st-johns-names-three-inaugural-ai-faculty-fellows
+  source: University announcement
+- date: "May 2026"
+  text: The Codify programming tutor paper appeared in the FLAIRS-39 proceedings.
+  url: https://doi.org/10.32473/flairs.39.1.141554
+  source: Conference paper
+- date: "September 25, 2025"
+  text: St. John’s announced ABET accreditation for its graduate Data Science and Cyber Security programs. I served as director of the Data Science program.
+  url: https://www.stjohns.edu/news-media/news/2025-09-25/st-johns-graduate-programs-cyber-security-and-data-science-earn-prestigious-accreditation
+  source: University announcement
+- date: "May 2025"
+  text: The National Science Foundation awarded I-Corps funding to assess the translation potential of our programming tutor.
+  url: https://api.nsf.gov/services/v1/awards/2523923.json
+  source: Award record
+- date: "April 7, 2025"
+  text: My team demonstrated the AI Tutor at the St. John’s Teaching Café.
+  url: https://www.stjohns.edu/academics/schools/college-professional-studies/signature-series/teaching-cafe
+  source: Event archive
+- date: "October 2, 2024"
+  text: St. John’s announced its participation in the AI Alliance and the AAC&U Institute on AI, Pedagogy, and the Curriculum.
+  url: https://www.stjohns.edu/news-media/news/2024-10-02/st-johns-university-joins-ai-organizations
+  source: University announcement
+- date: "2022"
+  text: I served as a FLAIRS-35 program chair and helped organize the Applied Natural Language Processing special track.
+  url: https://www.stjohns.edu/news-media/announcements/collins-college-professional-studies-csms-department-presents-35th-florida-artificial-intelligent
+  source: University announcement
+- date: "December 3, 2021"
+  text: I spoke on speech act classification in intelligent tutoring systems at the University of Windsor’s computer science colloquium.
+  url: https://www.uwindsor.ca/science/computerscience/100765/school-computer-science-colloquium-presentation-dr-fazel-keshtkarspeech-act-classification
+  source: Colloquium announcement

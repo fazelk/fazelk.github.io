@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  {% unless jekyll.environment == "production" %}<meta name="robots" content="noindex">{% endunless %}
+  <title>{% if page.url != '/' %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+  {% if page.academic_page %}
+    <link rel="stylesheet" href="{{ '/assets/css/academic-pages.css' | relative_url }}">
+  {% endif %}{% if page.research_editorial %}
+    <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+  {% endif %}
+</head>
+<body class="academic-site">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.short_title | escape }}</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        {% include primary-links.html %}
+      </nav>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <div class="mobile-panel">
+          <nav aria-label="Main navigation">{% include primary-links.html %}</nav>
+          <nav aria-label="Profile sections">{% include section-links.html %}</nav>
+          {% include profile-identity.html %}
+          {% include academic-profiles.html %}
+        </div>
+      </details>
+    </div>
+  </header>
+  <div class="workspace">
+    <aside class="profile">
+      {% if site.portrait %}
+        <img class="portrait" src="{{ site.portrait | relative_url }}" width="136" height="136" alt="Fazel Keshtkar">
+      {% else %}
+        <div class="portrait portrait-initials" aria-hidden="true">FK</div>
+      {% endif %}
+      {% include profile-identity.html %}
+      {% include academic-profiles.html %}
+      <nav class="section-nav" aria-label="Profile sections">{% include section-links.html %}</nav>
+    </aside>
+    <main id="content" tabindex="-1">
+      <article class="panel{% if page.academic_page %} academic-page{% endif %}{% if page.editorial_sections %} editorial-sections{% endif %}">
+        {% if page.url == '/' %}
+          <header class="hero">
+            <p class="eyebrow">St. John’s University</p>
+            <h1>{{ site.title | escape }}</h1>
+            <p class="hero-role"><strong>Professor of Computer Science | AI Faculty Fellow</strong></p>
+            <ul class="hero-details">
+              <li><strong>Program Director:</strong> M.S. in Computer Science and M.S. in Artificial Intelligence &amp; Data Science</li>
+              <li><strong>Research Areas:</strong> {{ site.research_interests | join: ' · ' | escape }}</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="button primary" href="{{ '/research/' | relative_url }}">Explore research</a>
+              <a class="button" href="{{ '/publications/' | relative_url }}">View publications</a>
+            </div>
+          </header>
+        {% else %}
+          <header class="page-heading">
+            <a class="page-back" href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> <span class="page-back-label">Back to Home</span></a>
+            {% if page.breadcrumb_parent.url and page.breadcrumb_parent.title %}
+              <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <ol>
+                  <li><a href="{{ '/' | relative_url }}">Home</a></li>
+                  <li><a href="{{ page.breadcrumb_parent.url | relative_url }}">{{ page.breadcrumb_parent.title | escape }}</a></li>
+                  <li aria-current="page">{{ page.title | escape }}</li>
+                </ol>
+              </nav>
+            {% endif %}
+            {% if page.research_editorial %}<p class="research-kicker">{{ page.research_editorial.kicker | escape }}</p>
+            {% endif %}<h1>{{ page.title | escape }}</h1>{% if page.research_editorial %}
+            <p class="research-subtitle">{{ page.research_editorial.subtitle | escape }}</p>{% endif %}
+            {% if page.intro %}
+              <p class="page-intro">{{ page.intro | escape }}</p>
+            {% endif %}
+          </header>
+        {% endif %}
+        <div class="prose">{{ content }}</div>
+        <footer class="site-footer">{{ site.title | escape }} · <a href="https://www.stjohns.edu/academics/faculty/fazel-keshtkar">St. John’s University</a></footer>
+      </article>
+    </main>
+  </div>
+  <script src="{{ '/assets/menu.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/return-navigation.js' | relative_url }}" defer></script>
+</body>
+</html>

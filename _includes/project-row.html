@@ -1,0 +1,8 @@
+<li id="{{ include.project.title | slugify }}">
+  <h3>{{ include.project.title | escape }}</h3>
+  <p class="entry-meta">{{ include.project.status | escape }}</p>
+  <p>{{ include.project.summary | escape }}</p>
+  {% if include.project.objective %}<p>{{ include.project.objective | escape }}</p>{% endif %}
+  {% include page-links.html links=include.project.links %}
+  {% if include.detail %}<p><a href="{{ include.detail | relative_url }}">Project details</a></p>{% endif %}
+</li>

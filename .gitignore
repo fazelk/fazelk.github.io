@@ -1,0 +1,13 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+.DS_Store
+.obsidian/
+docs/
+.env
+.env.*
+*.pem
+*.key

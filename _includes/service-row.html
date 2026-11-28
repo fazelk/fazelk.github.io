@@ -1,0 +1,5 @@
+<li>
+  <h3>{% if include.entry.url %}<a href="{{ include.entry.url | escape }}">{{ include.entry.role | escape }}</a>{% else %}{{ include.entry.role | escape }}{% endif %}</h3>
+  {% if include.entry.period %}<p class="entry-meta">{{ include.entry.period | escape }}</p>{% endif %}
+  <p>{{ include.entry.detail | escape }}</p>
+</li>

@@ -1,1 +1,87 @@
-# #fazelk
+# Fazel Keshtkar’s academic website
+
+This local Jekyll site uses the [Academic Pages](https://github.com/academicpages/academicpages.github.io) starter, its Minimal Mistakes styles, and a custom shared layout.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| `_pages/` | Markdown content and page URLs. |
+| `_layouts/academic.html` | Shared header, profile sidebar, mobile menu, main content, and footer. The home hero also lives here. |
+| `_includes/` | Reusable navigation lists, academic profile links, and profile identity. |
+| `_data/navigation.yml` | Labels, order, and destinations for both navigation menus. |
+| `_sass/` | Local Academic Pages and Minimal Mistakes styles and vendor components. |
+| `assets/css/` | `main.scss` compiles the theme. `academic.css` defines the site’s layout, colors, and responsive behavior. |
+| `assets/images/` | Local copy of the portrait from the university faculty profile. |
+| `assets/menu.js` | Closes the mobile menu when a link is selected or Escape is pressed. |
+| `_config.yml` | Site metadata, default layout, portrait path, academic profile links, Markdown settings, and URL configuration. |
+| `Gemfile`, `Gemfile.lock` | Ruby dependencies and the resolved versions used for verification. |
+| `_site/`, `.sass-cache/` | Generated preview output and Sass cache. Edit the corresponding source files. |
+| `.gitignore`, `LICENSE` | Local build exclusions for future version control and the upstream theme license. |
+
+| Page | Markdown file | URL |
+| --- | --- | --- |
+| Home | `_pages/home.md` | `/` |
+| Research | `_pages/research.md` | `/research/` |
+| Publications | `_pages/publications.md` | `/publications/` |
+| Projects | `_pages/projects.md` | `/projects/` |
+| Teaching | `_pages/teaching.md` | `/teaching/` |
+| CV | `_pages/cv.md` | `/cv/` |
+
+## Local development
+
+Use Ruby and Bundler. The preview was verified on this Mac with Ruby 2.6.10 and Bundler 2.4.22. Jekyll 3.10.0, the Kramdown GFM parser, WEBrick, and their dependencies are recorded in the lockfile. Initial installation requires access to RubyGems and may require macOS Command Line Tools to compile native gems. VS Code is optional.
+
+From the project folder, run:
+
+```sh
+bundle install
+bundle exec jekyll serve --host 127.0.0.1 --port 4000
+```
+
+Open <http://127.0.0.1:4000/>. Press **Control+C** in the terminal running Jekyll to stop it. In VS Code, open the repository folder with **File → Open Folder**, or run `code .` from the project folder.
+
+## Publish updates
+
+1. Pull the latest version with `git pull --ff-only`.
+2. Edit the relevant Markdown or data file in VS Code and check the local preview.
+3. Review the changes in **Source Control**, stage the intended files, commit, and push to `master`. From the terminal, use `git add <files>`, `git commit -m "Describe the update"`, and `git push`.
+4. Check the [Actions run](https://github.com/fazelk/fazelk.github.io/actions) and open the [public site](https://fazelk.github.io/) when deployment finishes.
+
+GitHub Actions builds the site with Jekyll and publishes the generated files through GitHub Pages. Local editor settings, review notes, and build output stay outside version control.
+
+## Maintenance and verification
+
+- Update page text in the Markdown files above. Keep existing `permalink` values and heading IDs if existing links should continue to work. When adding or renaming navigation entries, check their destinations in `_data/navigation.yml`.
+- Edit academic profile names and URLs under `academic_profiles` in `_config.yml`. The sidebar, mobile menu, and Publications page use that list. The matching platform icons in `assets/icons/` come from [Simple Icons](https://simpleicons.org/).
+- Edit the shared title, affiliation, and contact link in `_includes/profile-identity.html`. Edit the research summary and portrait path in `_config.yml`, and the home hero in `_layouts/academic.html`.
+- Refresh the browser after editing. Restart the Jekyll server after changing `_config.yml`. Use `bundle _2.4.22_ exec jekyll build` from the project directory to verify a standalone build.
+- The fixed header and left sidebar stay in place on desktop. The main content and sidebar scroll independently when needed. At 64rem wide and below, the fixed header offers the page links, profile identity, and academic links through the Menu control. The page scrolls normally.
+
+## Research organization and theme
+
+- The sidebar uses the broad research description from `research_interests` in `_config.yml`. The biography and research statement live in `_pages/home.md`. Keep detailed topics on `_pages/research.md`, which contains five sections for AI and machine learning, NLP, generative AI and LLMs, affective computing and human-centered AI, and AI in education and intelligent tutoring.
+- The palette is defined in `:root` in `assets/css/academic.css`. Academic Red (`#C8102E`) sets the header and primary accents, with Deep Red (`#A30D25`) for hover. The page uses Light Gray (`#F5F5F5`), the sidebar uses Soft Gray (`#EBEBEB`), and content uses white. Shared layout and mobile menu markup live in `_layouts/academic.html`. The new `_includes/profile-identity.html` serves both the desktop sidebar and mobile menu.
+- Task 03 verification covered all six routes at 1280, 820, and 390 CSS pixels wide. At a desktop viewport 420 pixels tall, the sidebar scrolled to its Contact link while the main pane scrolled separately to the homepage section. Browser and device coverage is limited to these viewport checks in the in-app browser.
+
+## Task 04 navigation
+
+Every secondary page uses the shared Back link. Internal visits can return through browser history, with scroll restoration for the desktop content pane and the mobile page. Direct and external visits use the Home fallback. For a future detail page, add a `breadcrumb_parent` object in its front matter with a `title` and a site-relative `url` to show the trail to its parent section.
+
+## Task 05 content maintenance
+
+- Keep citations in `_data/publications.yml`. Each record stores title, authors in publication order, year, category, status, and available source, venue, and identifier fields. Add new citations to the appropriate year and order same-year entries deliberately. Recent lists select `Published` or `Accepted` records by year, using source order for ties. Set topic tags in `_data/publication_topics.yml` by DOI, or by exact title for records without a DOI. Where a preprint and published paper are versions of the same work, keep the published entry and add its open version with `open_url`.
+- Update `_data/scholar_metrics.yml` only when you can read the current Google Scholar profile. Update all three metrics and the observation date together.
+- Maintain projects, funding, professional activities, and news in `_data/projects.yml`, `_data/funding.yml`, `_data/service.yml`, and `_data/news.yml`. Use published records for award dates and roles. Keep news newest first. Record unresolved facts in the local migration audit.
+
+## Task 05A change control
+
+Follow the approved requirements and design decisions. Review current shared components before editing them. Preserve existing content, navigation, and behavior unless the owner explicitly authorizes a change. Content migration should add to the site while preserving approved functionality. Ask for clarification when a requirement is unclear. Present materially different options for approval before implementing one. Stop and ask if a request conflicts with an earlier approval. Preserve the institutional email as the primary contact and keep telephone and fax numbers out of the website.
+
+## Stage B1 shared layout
+
+The desktop header and workspace use the same sidebar width. The navigation starts at the main panel’s leading edge, and the approved tablet and mobile Menu uses the same links. The homepage formats the configured research interests as a dot-separated line, while the sidebar reads the same list as a sentence. A secondary page can optionally set an `intro` in its front matter for a concise introduction beneath the shared title accent.
+
+## Stage B2 individual page previews
+
+Stage B2 uses the existing academic layout and adds page-scoped styles through `academic_page: true` in front matter. Entries, related links, and project-detail sections use reusable includes. Publication filters operate on the existing bibliography rendered by Jekyll, so all records remain readable without JavaScript. Preview routes are directly reviewable. The shared navigation is maintained in `_data/navigation.yml`.

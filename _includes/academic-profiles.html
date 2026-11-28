@@ -1,0 +1,13 @@
+<nav class="academic-profiles" aria-label="Academic profiles">
+  <ul>
+    {% for profile in site.academic_profiles %}
+      {% assign icon_path = '/assets/icons/' | append: profile.icon | append: '.svg' %}
+      <li>
+        <a href="{{ profile.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ profile.name | escape }} (opens in a new tab)">
+          <img src="{{ icon_path | relative_url }}" alt="" width="16" height="16">
+          {{ profile.name | escape }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

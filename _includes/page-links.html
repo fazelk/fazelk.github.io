@@ -1,0 +1,10 @@
+{% if include.links.size > 0 %}
+<ul class="entry-links">
+  {% for item in include.links %}
+    {% assign lead = item.url | slice: 0 %}
+    {% assign url = item.url %}
+    {% if lead == '/' %}{% assign url = url | relative_url %}{% endif %}
+    <li><a href="{{ url | escape }}">{{ item.title | escape }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}

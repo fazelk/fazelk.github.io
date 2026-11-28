@@ -1,0 +1,12 @@
+---
+layout: academic
+---
+{{ content }}
+{% for section in page.project_sections %}
+  {% if section.text or section.links %}
+    <h2>{{ section.title | escape }}</h2>
+    {% if section.text %}<p>{{ section.text | escape }}</p>{% endif %}
+    {% include page-links.html links=section.links %}
+  {% endif %}
+{% endfor %}
+{% include related-pages.html %}

@@ -1,0 +1,22 @@
+{% assign recent_limit = include.limit | default: 5 %}
+{% assign recent_count = 0 %}
+{% assign recent_papers = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
+<section class="recent-publications" aria-labelledby="recent-publications">
+  <h2 id="recent-publications">{{ include.title | default: "Recent Publications" | escape }}</h2>
+  <ul class="bibliography-list">
+    {% for recent_year in recent_papers %}
+      {% for recent_paper in recent_year.items %}
+        {% if recent_paper.status == 'Published' or recent_paper.status == 'Accepted' %}
+          {% include publication-topics.html record=recent_paper %}
+          {% if include.topic == nil or topic_tags contains include.topic %}
+            {% include publication-citation.html paper=recent_paper compact=true %}
+            {% assign recent_count = recent_count | plus: 1 %}
+            {% if recent_count >= recent_limit %}{% break %}{% endif %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+      {% if recent_count >= recent_limit %}{% break %}{% endif %}
+    {% endfor %}
+  </ul>
+  <p><a class="publication-all-link" href="{{ '/publications/' | relative_url }}#bibliography">View All Publications</a></p>
+</section>

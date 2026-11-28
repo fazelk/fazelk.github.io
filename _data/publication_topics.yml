@@ -1,0 +1,80 @@
+# Research filters for the canonical records in publications.yml.
+categories:
+  - {id: ai-tutors, label: AI Tutors & Intelligent Tutoring Systems}
+  - {id: education, label: AI in Education}
+  - {id: healthcare, label: Healthcare & Medical AI}
+  - {id: sentiment, label: Sentiment Analysis & Opinion Mining}
+  - {id: affect, label: Emotion & Affective Computing}
+  - {id: personality, label: Personality & Human Behavior}
+  - {id: nlp, label: Natural Language Processing}
+  - {id: generative, label: Large Language Models & Generative AI}
+  - {id: interaction, label: Human–Computer & Human–Robot Interaction}
+  - {id: machine-learning, label: Artificial Intelligence & Machine Learning}
+  - {id: analytics, label: Data Mining & Analytics}
+by_doi:
+  '10.32473/flairs.39.1.141553': [healthcare, nlp]
+  '10.32473/flairs.39.1.141554': [ai-tutors, education, generative]
+  '10.1109/fmlds67896.2025.00104': [healthcare, machine-learning]
+  '10.32473/flairs.38.1.138666': [ai-tutors, education]
+  '10.32473/flairs.38.1.138766': [healthcare, machine-learning, analytics]
+  '10.1016/j.ins.2024.120441': [healthcare]
+  '10.1109/fmlds63805.2024.00013': [healthcare, machine-learning]
+  '10.32473/flairs.37.1.135329': [healthcare, machine-learning, analytics]
+  '10.32473/flairs.37.1.135314': [ai-tutors, education]
+  '10.32473/flairs.37.1.135605': [healthcare]
+  '10.32473/flairs.37.1.135313': [healthcare]
+  '10.48550/arxiv.2405.08597': [generative]
+  '10.1007/978-3-031-25380-5_6': [healthcare]
+  '10.32473/flairs.36.133253': [healthcare]
+  '10.1007/978-3-031-24340-0_15': [nlp, personality]
+  '10.32473/flairs.v35i.130665': [healthcare]
+  '10.32473/flairs.v35i.130695': [healthcare]
+  '10.1007/978-3-031-21422-6_11': [healthcare]
+  '10.1109/icsc52841.2022.00036': [healthcare]
+  '10.1145/3431804': [healthcare, machine-learning]
+  '10.4018/ijdwm.2021040102': [nlp]
+  '10.1007/s00521-020-05157-2': [healthcare, machine-learning]
+  '10.32473/flairs.v34i1.128372': [nlp]
+  '10.5220/0009375900002513': [healthcare, nlp]
+  '10.1109/icsc.2020.00074': [nlp]
+  '10.1145/3279963.3279968': [interaction, healthcare]
+  '10.1145/3279963.3279970': [healthcare, analytics]
+  '10.4108/eai.23-3-2018.154373': [healthcare]
+  '10.1016/j.enbuild.2016.09.070': [machine-learning]
+  '10.1109/naps.2015.7335103': [machine-learning]
+  '10.1016/j.enbuild.2015.06.068': [machine-learning]
+  '10.1007/978-3-319-07221-0_28': [ai-tutors, education, nlp]
+  '10.1093/oxfordhb/9780199838639.013.003': [ai-tutors, education, nlp]
+  '10.1007/978-3-319-02738-8_5': [personality, education, analytics]
+  '10.1111/j.1467-8640.2012.00458.x': [affect, nlp]
+  '10.1007/978-3-642-39476-8_119': [ai-tutors, education, nlp]
+  '10.1007/978-3-642-39112-5_154': [ai-tutors, education]
+  '10.1017/s1351324911000118': [affect, nlp]
+  '10.1007/978-3-642-28601-8_42': [personality, education]
+  '10.1504/ijica.2012.046779': [machine-learning]
+  '10.1007/978-3-642-30950-2_21': [education, nlp, analytics]
+  '10.20381/ruor-4713': [affect, nlp]
+  '10.1007/978-3-642-24571-8_2': [affect, nlp]
+  '10.1109/nlpke.2009.5313787': [nlp]
+  '10.1007/978-3-642-01818-3_22': [nlp]
+  '10.1109/nlpke.2009.5313734': [sentiment, affect, nlp]
+  '10.3115/1708155.1708166': [nlp]
+  '10.1109/ccece.2006.277656': [healthcare, machine-learning]
+by_title:
+  'Optimizing Semantic Enrichment of Biomedical Content through Knowledge Sharing': [healthcare]
+  'Semantically: A Framework for Structured Biomedical Content Authoring and Publishing': [healthcare]
+  'Extract Semantic Pattern from Trolling Data': [nlp]
+  'Model-Free Reinforcement Learning Approach for Leader-Follower Formation Using Nonholonomic Mobile Robots': [machine-learning]
+  'Analyzing Students'' Interaction Based on Their Response to Determine Their Learning Outcomes': [education, analytics]
+  'Multi-Document Summarization Using Graph-Based Iterative Ranking Algorithms and Information Theoretical Distortion Measures': [nlp]
+  'A Data Mining Approach to Construct Production Rules in an Educational Game': [education, analytics]
+  'A Tool for Speech Act Classification Using Interactive Machine Learning': [nlp, machine-learning]
+  'Automated Detection of Mentors and Players in an Educational Game': [ai-tutors, education]
+  'Constructing a Personality-Annotated Corpus for Educational Game based on Leary''s Rose Framework': [personality, education]
+  'Introducing an Intelligent Virtual Suggester and Assessment in Computer Educational Games': [ai-tutors, education]
+  'Template Authoring Environment for the Automatic Generation of Narrative Content': [nlp]
+  'The Components of the Intelligent Virtual Mentoring and Assessment in Computer Education Games for e-Learning': [ai-tutors, education]
+  'A Corpus-based Method for Extracting Paraphrases of Emotion Terms': [affect, nlp]
+  'Analysis and Generation of Emotion in Texts': [affect, nlp]
+  'Conventional and Agent-Based Image Segmentation Algorithms: A Comparative Study': [machine-learning]
+  'An Agent-Based Model for Image Segmentation': [machine-learning]

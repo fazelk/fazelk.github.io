@@ -1,0 +1,34 @@
+{% assign paper = include.paper %}
+{% assign doi_url = nil %}
+{% if paper.doi %}{% assign doi_url = paper.doi | prepend: 'https://doi.org/' %}{% endif %}
+{% assign resource = doi_url | default: paper.url %}
+{% assign search_authors = paper.authors | join: ' ' %}
+{% assign search_keywords = paper.keywords | join: ' ' %}
+{% assign filter_type = paper.category %}
+{% if paper.status == 'Conference abstract' or paper.status == 'Poster abstract' %}
+  {% assign filter_type = 'Posters & Abstracts' %}
+{% endif %}
+{% if include.filterable %}{% include publication-topics.html record=paper %}{% endif %}
+<li{% if include.filterable %} data-publication data-type="{{ filter_type | escape }}" data-research="{{ topic_tags | join: ' ' | escape }}" data-search="{{ paper.title | append: ' ' | append: search_authors | append: ' ' | append: search_keywords | escape }}"{% endif %}>
+  {% if resource %}
+    <a class="publication-title" href="{{ resource | escape }}">{{ paper.title | escape }}</a>
+  {% else %}
+    <span class="publication-title">{{ paper.title | escape }}</span>
+  {% endif %}
+  <p>{{ paper.authors | join: ', ' | escape }}</p>
+  <p class="entry-meta">
+    {{ paper.year }} · {{ paper.category | escape }}{% if paper.venue %} · <cite>{{ paper.venue | escape }}</cite>{% if paper.volume %} {{ paper.volume | escape }}{% endif %}{% if paper.issue %}({{ paper.issue | escape }}){% endif %}{% if paper.pages %}, {{ paper.pages | escape }}{% endif %}{% if paper.article_number %}, article {{ paper.article_number | escape }}{% endif %}{% endif %}
+    {% if paper.status and paper.status != 'Published' %} · {{ paper.status | escape }}{% endif %}
+  </p>
+  {% unless include.compact %}
+  {% if doi_url or paper.url or paper.open_url or paper.bibtex_url or paper.project_url %}
+    <ul class="entry-links">
+      {% if doi_url %}<li><a href="{{ doi_url | escape }}" aria-label="DOI for {{ paper.title | escape }}">DOI</a></li>{% endif %}
+      {% if paper.url and paper.url != doi_url %}<li><a href="{{ paper.url | escape }}" aria-label="Source record for {{ paper.title | escape }}">Source record</a></li>{% endif %}
+      {% if paper.open_url %}<li><a href="{{ paper.open_url | escape }}" aria-label="Open version of {{ paper.title | escape }}">{% if paper.open_url contains '.pdf' %}PDF{% else %}Open version{% endif %}</a></li>{% endif %}
+      {% if paper.bibtex_url %}<li><a href="{{ paper.bibtex_url | escape }}" aria-label="BibTeX for {{ paper.title | escape }}">BibTeX</a></li>{% endif %}
+      {% if paper.project_url %}<li><a href="{{ paper.project_url | relative_url }}" aria-label="Project for {{ paper.title | escape }}">Project</a></li>{% endif %}
+    </ul>
+  {% endif %}
+  {% endunless %}
+</li>

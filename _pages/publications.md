@@ -1,0 +1,76 @@
+---
+title: Publications
+permalink: /publications/
+academic_page: true
+intro: Recent publications and the complete bibliography, with author lists, venues, and source links.
+related:
+  - {title: Research areas, url: /research/}
+  - {title: Research projects, url: /projects/}
+---
+
+{% assign years = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
+{% assign types = site.data.publications | map: 'category' | uniq | sort %}
+{% assign abstracts = site.data.publications | where: 'status', 'Conference abstract' %}
+{% assign posters = site.data.publications | where: 'status', 'Poster abstract' %}
+<div id="publication-browser">
+  <form class="publication-filters" role="search" aria-label="Filter bibliography" hidden>
+    <label class="publication-search">Title, author, keyword, or research topic
+      <input name="query" type="search">
+    </label>
+    <label>Research category
+      <select name="research">
+        <option value="">All research categories</option>
+        {% for topic in site.data.publication_topics.categories %}
+          <option value="{{ topic.id | escape }}">{{ topic.label | escape }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Year
+      <select name="year">
+        <option value="">All years</option>
+        {% for year in years %}<option value="{{ year.name }}">{{ year.name }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Publication type
+      <select name="type">
+        <option value="">All types</option>
+        {% for type in types %}<option value="{{ type | escape }}">{{ type | escape }}</option>{% endfor %}
+        {% if abstracts.size > 0 or posters.size > 0 %}<option value="Posters &amp; Abstracts">Posters &amp; Abstracts</option>{% endif %}
+      </select>
+    </label>
+    <label class="publication-grouping">Group by
+      <select name="grouping">
+        <option value="year">Year</option>
+        <option value="research">Research Category</option>
+        <option value="type">Publication Type</option>
+      </select>
+    </label>
+    <button type="reset">Clear filters</button>
+  </form>
+  {% include recent-publications.html %}
+  <h2 id="bibliography">All Publications</h2>
+  <span id="all-publications"></span>
+  <p class="entry-meta" role="status" data-publication-status></p>
+  <div data-publication-results>
+  {% for year in years %}
+    <section data-year="{{ year.name }}" aria-labelledby="publication-year-{{ year.name }}">
+      <h3 class="bibliography-year" id="publication-year-{{ year.name }}">{{ year.name }}</h3>
+      <ul class="bibliography-list">
+      {% for paper in year.items %}
+        {% include publication-citation.html paper=paper filterable=true %}
+      {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+  </div>
+</div>
+
+<script src="{{ '/assets/publication-filters.js' | relative_url }}" defer></script>
+
+<span id="publication-indexes-and-citation-metrics"></span>
+
+## Academic Profiles
+
+{% include academic-profiles.html %}
+
+{% include related-pages.html %}

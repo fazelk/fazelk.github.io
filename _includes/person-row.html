@@ -1,0 +1,11 @@
+<li class="person-row">
+  {% if include.person.photo %}
+    <img src="{{ include.person.photo | relative_url }}" alt="" width="48" height="48" loading="lazy">
+  {% endif %}
+  <div>
+    <h3>{{ include.person.name | escape }}</h3>
+    {% if include.person.role %}<p class="entry-meta">{{ include.person.role | escape }}</p>{% endif %}
+    {% if include.person.detail %}<p>{{ include.person.detail | escape }}</p>{% endif %}
+    {% include page-links.html links=include.person.links %}
+  </div>
+</li>

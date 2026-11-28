@@ -1,0 +1,5 @@
+<li>
+  <h3><a href="{{ include.resource.url | escape }}">{{ include.resource.title | escape }}</a></h3>
+  {% if include.resource.description %}<p>{{ include.resource.description | escape }}</p>{% endif %}
+  {% if include.resource.attribution %}<p class="entry-meta">{{ include.resource.attribution | escape }}</p>{% endif %}
+</li>

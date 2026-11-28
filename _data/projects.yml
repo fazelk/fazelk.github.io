@@ -1,0 +1,36 @@
+- title: Codify AI and adaptive AI tutoring
+  status: Active
+  summary: A Socratic programming tutor that offers guided explanations and practice. The AI Faculty Fellowship extends Codify to study how tutoring adapts to different learners and how to evaluate its educational effectiveness.
+  links:
+    - title: Codify
+      url: https://codifyai.org/
+    - title: Conference paper
+      url: https://doi.org/10.32473/flairs.39.1.141554
+    - title: Fellowship announcement
+      url: https://www.stjohns.edu/news-media/news/2026-11-18/st-johns-names-three-inaugural-ai-faculty-fellows
+- title: AutoMentor
+  status: Earlier research
+  summary: At the University of Memphis, I led development of the natural language processing and generation component for AutoMentor, an automated mentor for a collaborative educational game. I also worked on question generation for an epistemic educational game.
+  links:
+    - title: Faculty biography
+      url: https://www.stjohns.edu/academics/faculty/fazel-keshtkar
+    - title: AutoMentor paper
+      url: https://doi.org/10.1007/978-3-642-39112-5_154
+- title: Robot dialogue in healthcare
+  status: Earlier research
+  summary: This project explored multimodal dialogue with a social robot in a healthcare context. The NLP Group lists undergraduate researcher Neelesh Rastogi as a contributor.
+  links:
+    - title: ACM workshop paper
+      url: https://doi.org/10.1145/3279963.3279968
+- title: Public-health signals in social media
+  status: Earlier research
+  summary: This work examined whether language patterns in public posts could help researchers identify potential outbreak signals. The NLP Group lists Neelesh Rastogi as a contributor to the project.
+  links:
+    - title: NLP Group project archive
+      url: https://sites.google.com/view/fazel/nlp-group-research
+- title: Clinician burnout surveillance
+  status: Published research
+  summary: A collaboration on computational analysis of clinical narratives for studying indicators associated with clinician burnout.
+  links:
+    - title: Preprint
+      url: https://arxiv.org/abs/2509.04497

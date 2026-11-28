@@ -1,0 +1,1322 @@
+---
+- title: A Narrative-Driven Computational Framework for Clinician Burnout Surveillance
+  authors:
+  - Fazel Keshtkar
+  - Alyssa Meczkowska
+  - Neeam Shahriar Hayder
+  - Syed Ahmad Chan Bukhari
+  year: 2026
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '39'
+  issue: '1'
+  doi: 10.32473/flairs.39.1.141553
+  open_url: https://arxiv.org/abs/2509.04497
+  sources:
+  - https://openalex.org/W7160393863
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:zA6iFVUQeVQC
+  - https://doi.org/10.32473/flairs.39.1.141553
+  - https://doi.org/10.32473/flairs.39.1.141553
+  selected: true
+- title: 'Codify: An Intelligent Socratic Tutoring System for Programming Education'
+  authors:
+  - Allan Ilyasov
+  - Giulio Bardelli
+  - Sebastian Torres
+  - Fazel Keshtkar
+  year: 2026
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '39'
+  issue: '1'
+  doi: 10.32473/flairs.39.1.141554
+  open_url: https://journals.flvc.org/FLAIRS/article/download/141554/147183
+  sources:
+  - https://openalex.org/W7160420104
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:4OULZ7Gr8RgC
+  - https://doi.org/10.32473/flairs.39.1.141554
+  - https://dblp.org/pid/68/1883.html
+  - https://doi.org/10.32473/flairs.39.1.141554
+  project_url: "/projects/#codify-ai-and-adaptive-ai-tutoring"
+  selected: true
+- title: A Machine Learning Framework for Pathway-Driven Therapeutic Target Discovery
+    in Metabolic Disorders
+  authors:
+  - Iram Wajahat
+  - Amritpal Singh
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2025
+  category: Conference papers
+  status: Published
+  venue: IEEE International Conference on Future Machine Learning and Data Science
+    (FMLDS)
+  pages: 641–645
+  doi: 10.1109/fmlds67896.2025.00104
+  open_url: https://arxiv.org/abs/2509.18140
+  sources:
+  - https://openalex.org/W7140301414
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:u_35RYKgDlwC
+  - https://doi.org/10.1109/fmlds67896.2025.00104
+  - https://dblp.org/pid/68/1883.html
+- title: 'AI Tutor: Transforming Education with Intelligent Learning'
+  authors:
+  - Fazel Keshtkar
+  - Sebastian Chalarca
+  - Giulio Bardelli
+  - Allan Ilyasov
+  - Sebastian Torres
+  - Syed Ahmad Chan Bukhari
+  year: 2025
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '38'
+  doi: 10.32473/flairs.38.1.138666
+  open_url: https://journals.flvc.org/FLAIRS/article/download/138666/144108
+  sources:
+  - https://openalex.org/W4410398240
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:3s1wT3WcHBgC
+  selected: true
+- title: 'Integrating Machine Learning and Pathway Analysis for Precision Medicine
+    in Type 2 Diabetes: Predictive Modeling and Therapeutic Target Identification'
+  authors:
+  - Iram Wajahat
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2025
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '38'
+  doi: 10.32473/flairs.38.1.138766
+  open_url: https://journals.flvc.org/FLAIRS/article/download/138766/144107
+  sources:
+  - https://openalex.org/W4410397978
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:rO6llkc54NcC
+- title: A socio-technical approach to trustworthy semantic biomedical content generation
+    and sharing
+  authors:
+  - Asim Abbas
+  - Tahir Hameed
+  - Fazel Keshtkar
+  - Seifedine Kadry
+  - Syed Ahmad Chan Bukhari
+  year: 2024
+  category: Journal articles
+  status: Published
+  venue: Information Sciences
+  volume: '666'
+  doi: 10.1016/j.ins.2024.120441
+  open_url: https://www.sciencedirect.com/science/article/am/pii/S0020025524003542
+  sources:
+  - https://openalex.org/W4392563513
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:70eg2SAEIzsC
+  article_number: '120441'
+- title: A Symbolic AI Framework for Enhanced Diabetes Prognosis Accuracy and Explainability
+  authors:
+  - Iram Wajahat
+  - Amritpal Singh
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2024
+  category: Conference papers
+  status: Published
+  venue: IEEE International Conference on Future Machine Learning and Data Science
+    (FMLDS)
+  pages: 15–20
+  doi: 10.1109/fmlds63805.2024.00013
+  sources:
+  - https://openalex.org/W4407639129
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:ZHo1McVdvXMC
+- title: 'Advancing Precision Healthcare Analytics: Machine Learning Approach-es for
+    Diabetes Prognosis using the PIMA Indian Dataset'
+  authors:
+  - Iram Wajahat
+  - Fazel Keshtkar
+  - Sayed Ahmad Chan Bukhari
+  year: 2024
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '37'
+  doi: 10.32473/flairs.37.1.135329
+  open_url: https://journals.flvc.org/FLAIRS/article/download/135329/140144
+  sources:
+  - https://openalex.org/W4400280907
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:HoB7MX3m0LUC
+- title: 'AI Tutor: Student''s Perceptions and Expectations of AI-Driven Tutoring
+    Systems: A Survey-Based Investigation'
+  authors:
+  - Fazel Keshtkar
+  - Neelesh Rastogi
+  - Sebastian Chalarca
+  - Syed Ahmad Chan Bukhari
+  year: 2024
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '37'
+  doi: 10.32473/flairs.37.1.135314
+  open_url: https://journals.flvc.org/FLAIRS/article/download/135314/139973
+  sources:
+  - https://openalex.org/W4400281976
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:g5m5HwL7SMYC
+  selected: true
+- title: Enhancing Biomedical Knowledge Representation Through Knowledge Graphs
+  authors:
+  - Sebastian Chalarca
+  - Asim Abbas
+  - Mutahira Khalid
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2024
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '37'
+  doi: 10.32473/flairs.37.1.135605
+  open_url: https://journals.flvc.org/FLAIRS/article/download/135605/139979
+  sources:
+  - https://openalex.org/W4400281181
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:M05iB0D1s5AC
+- title: 'Promoting Transparency and Trust in Biomedical Data: A FAIR Approach to
+    Content Creation and Sharing'
+  authors:
+  - Asim Abbas
+  - Sebastian Chalarca
+  - Iram Wajahat
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Ukhari
+  year: 2024
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '37'
+  doi: 10.32473/flairs.37.1.135313
+  open_url: https://journals.flvc.org/FLAIRS/article/download/135313/139822
+  sources:
+  - https://openalex.org/W4400281468
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:pqnbT2bcN3wC
+- title: Risks and Opportunities of Open-Source Generative AI
+  authors:
+  - Eiras, Francisco
+  - Petrov, Aleksandar
+  - Vidgen, Bertie
+  - Schroeder, Christian
+  - Pizzati, Fabio
+  - Elkins, Katherine
+  - Mukhopadhyay, Supratik
+  - Bibi, Adel
+  - Purewal, Aaron
+  - Botos, Csaba
+  - Steibel, Fabro
+  - Keshtkar, Fazel
+  - Barez, Fazl
+  - Smith, Genevieve
+  - Guadagni, Gianluca
+  - Chun, Jon
+  - Cabot, Jordi
+  - Imperial, Joseph
+  - Nolazco, Juan Arturo
+  - Landay, Lori
+  - Jackson, Matthew
+  - Torr, Phillip H. S.
+  - Darrell, Trevor
+  - Lee, Yong
+  - Foerster, Jakob
+  year: 2024
+  category: Preprints
+  status: Preprint
+  venue: arXiv
+  doi: 10.48550/arxiv.2405.08597
+  url: https://ora.ox.ac.uk/objects/uuid:c0be3157-51d7-4e79-bc8d-d11657fd66b1/files/ss4655j498
+  open_url: https://arxiv.org/abs/2405.08597
+  sources:
+  - https://openalex.org/W4396944934
+  selected: true
+- title: 'Special Topics Courses in ABET Accredited Computer Science Degree Curriculum:
+    Benefits and Challenges'
+  authors:
+  - J. DeBello
+  - P. Ghazizadeh
+  - Fazel Keshtkar
+  year: 2024
+  category: Other scholarly contributions
+  venue: INTED2024 Proceedings
+  url: https://library.iated.org/download/INTED2024TOC
+  sources:
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:ldfaerwXgEUC
+  status: Conference abstract
+  pages: '7535'
+- title: A Decentralized Environment for Biomedical Semantic Content Authoring and
+    Publishing
+  authors:
+  - Asim Abbas
+  - Steve Fonin Mbouadeu
+  - Fazel Keshtkar
+  - Hasan Ali Khattak
+  - Tahir Hameed
+  - Syed Ahmad Chan Bukhari
+  year: 2023
+  category: Workshop papers
+  status: Published
+  venue: Web Engineering (ICWE 2022 Workshops)
+  pages: 75–86
+  doi: 10.1007/978-3-031-25380-5_6
+  sources:
+  - https://openalex.org/W4318831643
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:J_g5lzvAfSwC
+  - https://orcid.org/0000-0002-7022-6238/work/139713201
+  - https://api.crossref.org/works/10.1007/978-3-031-25380-5_6
+  - https://doi.org/10.1007/978-3-031-25380-5_6
+- title: Enhancing Biomedical Semantic Annotations through a Knowledge Graph-Based
+    Approach
+  authors:
+  - Asim Abbas
+  - Mutahira Khalid
+  - Sebastian Chalarca
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2023
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '36'
+  doi: 10.32473/flairs.36.133253
+  open_url: https://journals.flvc.org/FLAIRS/article/download/133253/137809
+  sources:
+  - https://openalex.org/W4375858608
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:vV6vV6tmYwMC
+  - https://orcid.org/0000-0002-7022-6238/work/133705712
+  - https://orcid.org/0000-0002-7022-6238/work/139713202
+- title: Using Cognitive Learning Method to Analyze Aggression in Social Media Text
+  authors:
+  - Sayef Iqbal
+  - Fazel Keshtkar
+  year: 2023
+  category: Conference papers
+  status: Published
+  venue: Computational Linguistics and Intelligent Text Processing (CICLing)
+  pages: 198–211
+  doi: 10.1007/978-3-031-24340-0_15
+  sources:
+  - https://openalex.org/W4321851699
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:isC4tDSrTZIC
+  - https://doi.org/10.1007/978-3-031-24340-0_15
+- title: A Sociotechnical Framework for Semantic Biomedical Content Authoring and
+    Publishing
+  authors:
+  - Steve Fonin Mbouadeu
+  - Asim Abbas
+  - Fazel Keshtkar
+  - Iram Wajahat
+  - Syed Ahmad Chan Bukhari
+  year: 2022
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '35'
+  doi: 10.32473/flairs.v35i.130665
+  open_url: https://journals.flvc.org/FLAIRS/article/download/130665/133907
+  sources:
+  - https://openalex.org/W4225414659
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:GnPB-g6toBAC
+- title: Biomedical Scholarly Article Editing and Sharing using Holistic Semantic
+    Uplifting Approach
+  authors:
+  - Asim Abbas
+  - Steve Fonin Mbouadeu
+  - Fazel Keshtkar
+  - Joan DeBello
+  - Syed Ahmad Chan Bukhari
+  year: 2022
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '35'
+  doi: 10.32473/flairs.v35i.130695
+  open_url: https://journals.flvc.org/FLAIRS/article/download/130695/133899
+  sources:
+  - https://openalex.org/W4225405103
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:O3NaXMp0MMsC
+- title: Committee Listings
+  authors:
+  - Fazel Keshtkar
+  year: 2022
+  category: Other scholarly contributions
+  status: Proceedings front matter
+  venue: International FLAIRS Conference Proceedings
+  volume: '35'
+  doi: 10.32473/flairs.v35i.130973
+  open_url: https://journals.flvc.org/FLAIRS/article/download/130973/133827
+  sources:
+  - https://openalex.org/W4225399923
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:k_IJM867U9cC
+- title: FLAIRS-35 Invited Talk Abstracts
+  authors:
+  - Fazel Keshtkar
+  year: 2022
+  category: Other scholarly contributions
+  status: Proceedings front matter
+  venue: International FLAIRS Conference Proceedings
+  volume: '35'
+  doi: 10.32473/flairs.v35i.130910
+  open_url: https://journals.flvc.org/FLAIRS/article/download/130910/133828
+  sources:
+  - https://openalex.org/W4229078605
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:YFjsv_pBGBYC
+- title: Optimizing Semantic Enrichment of Biomedical Content through Knowledge Sharing
+  authors:
+  - Asim Abbas
+  - Steve Mbouadeu
+  - Avinash Bisram
+  - Nadeem Iqbal
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2022
+  category: Workshop papers
+  status: Published
+  venue: Knowledge-aware and Conversational Recommender Systems (KaRS)
+  pages: 65–72
+  url: https://ceur-ws.org/Vol-3294/long4.pdf
+  sources:
+  - https://openalex.org/W7239519505
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:NaGl4SEjCO4C
+- title: Preface
+  authors:
+  - Fazel Keshtkar
+  year: 2022
+  category: Other scholarly contributions
+  status: Proceedings front matter
+  venue: International FLAIRS Conference Proceedings
+  volume: '35'
+  doi: 10.32473/flairs.v35i.130912
+  open_url: https://journals.flvc.org/FLAIRS/article/download/130912/133826
+  sources:
+  - https://openalex.org/W4225396403
+- title: Proficient Annotation Recommendation in a Biomedical Content Authoring Environment
+  authors:
+  - Asim Abbas
+  - Steve Mbouadeu
+  - Avinash Bisram
+  - Nadeem Iqbal
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2022
+  category: Conference papers
+  status: Published
+  venue: Knowledge Graphs and Semantic Web
+  pages: 149–162
+  doi: 10.1007/978-3-031-21422-6_11
+  sources:
+  - https://openalex.org/W4312800626
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:RGFaLdJalmkC
+- title: Towards Structured Biomedical Content Authoring and Publishing
+  authors:
+  - Steve Fonin Mbouadeu
+  - Asim Abbas
+  - Faizan Ahmed
+  - Fazel Keshtkar
+  - Joan De Bello
+  - Syed Ahmad Chan Bukhari
+  year: 2022
+  category: Conference papers
+  status: Published
+  venue: IEEE International Conference on Semantic Computing (ICSC)
+  pages: 175–176
+  doi: 10.1109/icsc52841.2022.00036
+  sources:
+  - https://openalex.org/W4220728879
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:hMod-77fHWUC
+- title: A Deep Learning Approach for COVID-19 8 Viral Pneumonia Screening with X-ray
+    Images
+  authors:
+  - Faizan Ahmed
+  - Syed Ahmad Chan Bukhari
+  - Fazel Keshtkar
+  year: 2021
+  category: Journal articles
+  status: Published
+  venue: Digital Government Research and Practice
+  volume: '2'
+  issue: '2'
+  pages: 1–12
+  doi: 10.1145/3431804
+  sources:
+  - https://openalex.org/W3097582232
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:j3f4tGmQtD8C
+- title: Committee Listings
+  authors:
+  - Eric Bell
+  - Fazel Keshtkar
+  year: 2021
+  category: Other scholarly contributions
+  status: Proceedings front matter
+  venue: International FLAIRS Conference Proceedings
+  volume: '34'
+  issue: '1'
+  doi: 10.32473/flairs.v34i1.128751
+  open_url: https://journals.flvc.org/FLAIRS/article/download/128751/130011
+  sources:
+  - https://openalex.org/W4248507868
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:k_IJM867U9cC
+- title: 'Frameworks for Querying Databases Using Natural Language: A Literature Review
+    – NLP-to-DB Querying Frameworks'
+  authors:
+  - Syed Ahmad Chan Bukhari
+  - Hafsa Shareef Dar
+  - M. Ikramullah Lali
+  - Fazel Keshtkar
+  - Khalid Mahmood Malik
+  - Seifedine Kadry
+  year: 2021
+  category: Journal articles
+  status: Published
+  venue: International Journal of Data Warehousing and Mining
+  volume: '17'
+  issue: '2'
+  pages: 21–38
+  doi: 10.4018/ijdwm.2021040102
+  sources:
+  - https://openalex.org/W3153008428
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:iH-uZ7U-co4C
+  - https://orcid.org/0000-0002-7022-6238/work/94402531
+- title: Invited Talk Abstracts
+  authors:
+  - Eric Bell
+  - Fazel Keshtkar
+  year: 2021
+  category: Other scholarly contributions
+  status: Proceedings front matter
+  venue: International FLAIRS Conference Proceedings
+  volume: '34'
+  issue: '1'
+  doi: 10.32473/flairs.v34i1.128752
+  open_url: https://journals.flvc.org/FLAIRS/article/download/128752/130010
+  sources:
+  - https://openalex.org/W3163797210
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:maZDTaKrznsC
+- title: 'LDA–GA–SVM: improved hepatocellular carcinoma prediction through dimensionality
+    reduction and genetically optimized support vector machine'
+  authors:
+  - Liaqat Ali
+  - Iram Wajahat
+  - Noorbakhsh Amiri Golilarz
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2021
+  category: Journal articles
+  status: Published
+  venue: Neural Computing and Applications
+  volume: '33'
+  issue: '7'
+  pages: 2783–2792
+  doi: 10.1007/s00521-020-05157-2
+  sources:
+  - https://openalex.org/W3041911350
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:4JMBOYKVnBMC
+  - https://orcid.org/0000-0002-7022-6238/work/94402535
+  - https://api.crossref.org/works/10.1007/s00521-020-05157-2
+  - https://doi.org/10.1007/s00521-020-05157-2
+- title: Preface
+  authors:
+  - Eric Bell
+  - Fazel Keshtkar
+  year: 2021
+  category: Other scholarly contributions
+  status: Proceedings front matter
+  venue: International FLAIRS Conference Proceedings
+  volume: '34'
+  issue: '1'
+  doi: 10.32473/flairs.v34i1.128750
+  open_url: https://journals.flvc.org/FLAIRS/article/download/128750/130012
+  sources:
+  - https://openalex.org/W4232164235
+- title: 'Semantically: A Framework for Structured Biomedical Content Authoring and
+    Publishing'
+  authors:
+  - Steve Fonin Mbouadeu
+  - Fazel Keshtkar
+  - Syed Ahmad Chan Bukhari
+  year: 2021
+  category: Workshop papers
+  status: Published
+  venue: ISWC 2021 Posters, Demos and Industry Tracks
+  url: https://ceur-ws.org/Vol-2980/paper367.pdf
+  sources:
+  - https://openalex.org/W3210465620
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:dfsIfKJdRG4C
+- title: The Semantics and Collocations Relation in Food Reviews
+  authors:
+  - Fazel Keshtkar
+  - Ledong Shi
+  - Syed Ahmad Chan Bukhari
+  year: 2021
+  category: Conference papers
+  status: Published
+  venue: International FLAIRS Conference Proceedings
+  volume: '34'
+  issue: '1'
+  doi: 10.32473/flairs.v34i1.128372
+  open_url: https://journals.flvc.org/FLAIRS/article/download/128372/129999
+  sources:
+  - https://openalex.org/W3161617158
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:bEWYMUwI8FkC
+- title: Extract Semantic Pattern from Trolling Data
+  authors:
+  - Sayef Iqbal
+  - Fazel Keshtkar
+  - Soon Ae Chun
+  year: 2020
+  category: Conference papers
+  status: Published
+  venue: FLAIRS-33
+  pages: 509–514
+  url: https://dblp.uni-trier.de/db/conf/flairs/flairs2020.html#IqbalKC20
+  sources:
+  - https://openalex.org/W3038082239
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:e5wmG9Sq2KIC
+  - https://orcid.org/0000-0002-7022-6238/work/94402518
+- title: Model-Free Reinforcement Learning Approach for Leader-Follower Formation
+    Using Nonholonomic Mobile Robots
+  authors:
+  - Suruz Miah
+  - Amr Elhussein
+  - Fazel Keshtkar
+  - Mohammed Abouheaf
+  year: 2020
+  category: Conference papers
+  status: Published
+  venue: FLAIRS-33
+  url: https://www.aaai.org/ocs/index.php/FLAIRS/FLAIRS20/paper/download/18465/17618
+  sources:
+  - https://openalex.org/W3208337653
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:RHpTSmoSYBkC
+- title: Using BERT and Semantic Patterns to Analyze Disease Outbreak Context over
+    Social Network Data
+  authors:
+  - Neelesh Rastogi
+  - Fazel Keshtkar
+  year: 2020
+  category: Conference papers
+  status: Published
+  venue: International Joint Conference on Biomedical Engineering Systems and Technologies
+    (BIOSTEC)
+  pages: 854–863
+  doi: 10.5220/0009375900002513
+  sources:
+  - https://openalex.org/W3011448210
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:r0BpntZqJG4C
+  - https://orcid.org/0000-0002-7022-6238/work/94402521
+- title: Using Computational Linguistics to Extract Semantic Patterns from Trolling
+    Data
+  authors:
+  - Sayef Iqbal
+  - Soon Ae Chun
+  - Fazel Keshtkar
+  year: 2020
+  category: Conference papers
+  status: Published
+  venue: IEEE International Conference on Semantic Computing (ICSC)
+  pages: 369–374
+  doi: 10.1109/icsc.2020.00074
+  sources:
+  - https://openalex.org/W3011050683
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:R3hNpaxXUhUC
+  - https://orcid.org/0000-0002-7022-6238/work/94402547
+- title: A multi-modal human robot interaction framework based on cognitive behavioral
+    therapy model
+  authors:
+  - Neelesh Rastogi
+  - Fazel Keshtkar
+  - Md Suruz Miah
+  year: 2018
+  category: Workshop papers
+  status: Published
+  venue: Human-Habitat for Health (H3)
+  pages: 1–6
+  doi: 10.1145/3279963.3279968
+  sources:
+  - https://openalex.org/W2899396843
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:L8Ckcad2t8MC
+  - https://orcid.org/0000-0002-7022-6238/work/94402533
+- title: 'CRADLE: an IoMT psychophysiological analytics platform'
+  authors:
+  - Nikhil Yadav
+  - Fazel Keshtkar
+  - Christina Schweikert
+  - Giancarlo Crocetti
+  year: 2018
+  category: Workshop papers
+  status: Published
+  venue: Human-Habitat for Health (H3)
+  pages: 1–7
+  doi: 10.1145/3279963.3279970
+  sources:
+  - https://openalex.org/W2898794733
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:IWHjjKOFINEC
+  - https://orcid.org/0000-0002-7022-6238/work/94402540
+- title: Intelligent Networked Navigation of Mobile Robots with Collision Avoidance
+  authors:
+  - Suruz Miah
+  - Hicham Chaoui
+  - Fazel Keshtkar
+  year: 2018
+  category: Conference papers
+  status: Published
+  venue: Annual Conference of the IEEE Industrial Electronics Society (IECON)
+  pages: 2546–2551
+  doi: 10.1109/iecon.2018.8591432
+  sources:
+  - https://openalex.org/W2906921182
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:hC7cP41nSMkC
+  - https://orcid.org/0000-0002-7022-6238/work/94402542
+- title: 'Internalization among Technology Entrepreneurs: Looking to the Future While
+    Grounded in the Past'
+  authors:
+  - Cesar Bandera
+  - Fazel Keshtkar
+  - Katia Passerini
+  year: 2018
+  category: Conference papers
+  status: Published
+  venue: Hawaii International Conference on System Sciences (HICSS)
+  doi: 10.24251/hicss.2018.520
+  sources:
+  - https://openalex.org/W2781800030
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:7PzlFSSx8tAC
+- title: Secure Mobile Automation of Ecological Momentary Assessments (EMA) For Structured
+    Querying
+  authors:
+  - Nikhil Yadav
+  - Mehrdad Aliasgari
+  - Christopher Azzara
+  - Fazel Keshtkar
+  year: 2018
+  category: Journal articles
+  status: Published
+  venue: ICST Transactions on Ambient Systems
+  volume: '5'
+  issue: '17'
+  doi: 10.4108/eai.23-3-2018.154373
+  sources:
+  - https://openalex.org/W2789896639
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:hFOr9nPyWt4C
+  - https://orcid.org/0000-0002-7022-6238/work/94402522
+  article_number: '154373'
+- title: 'Knowledge management and the entrepreneur: Insights from Ikujiro Nonaka''s
+    Dynamic Knowledge Creation model (SECI)'
+  authors:
+  - Cesar Bandera
+  - Fazel Keshtkar
+  - Michael R. Bartolacci
+  - Shiromani Neerudu
+  - Katia Passerini
+  year: 2017
+  category: Journal articles
+  status: Published
+  venue: International Journal of Innovation Studies
+  volume: '1'
+  issue: '3'
+  pages: 163–174
+  doi: 10.1016/j.ijis.2017.10.005
+  open_url: https://www.sciencedirect.com/science/article/pii/S2096248717300061/pdf
+  sources:
+  - https://openalex.org/W2780892640
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:QIV2ME_5wuYC
+  - https://orcid.org/0000-0002-7022-6238/work/94402527
+- title: Adaptive residential demand-side management using rule-based techniques in
+    smart grid environments
+  authors:
+  - Azim Keshtkar
+  - Siamak Arzanpour
+  - Fazel Keshtkar
+  year: 2016
+  category: Journal articles
+  status: Published
+  venue: Energy and Buildings
+  volume: '133'
+  pages: 281–294
+  doi: 10.1016/j.enbuild.2016.09.070
+  sources:
+  - https://openalex.org/W2529078127
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:mVmsd5A6BfQC
+  - https://orcid.org/0000-0002-7022-6238/work/94402548
+  - https://api.crossref.org/works/10.1016/j.enbuild.2016.09.070
+  - https://doi.org/10.1016/j.enbuild.2016.09.070
+- title: An autonomous system via fuzzy logic for residential peak load management
+    in smart grids
+  authors:
+  - Azim Keshtkar
+  - Siamak Arzanpour
+  - Fazel Keshtkar
+  year: 2015
+  category: Conference papers
+  status: Published
+  venue: North American Power Symposium (NAPS)
+  pages: 1–6
+  doi: 10.1109/naps.2015.7335103
+  sources:
+  - https://openalex.org/W2150693779
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:qxL8FJ1GzNcC
+  - https://orcid.org/0000-0002-7022-6238/work/94402539
+- title: Analyzing Students' Interaction Based on Their Response to Determine Their
+    Learning Outcomes
+  authors:
+  - Fazel Keshtkar
+  - Jordan Cowart
+  - Ben Kingen
+  - Andrew Crutcher
+  year: 2015
+  category: Conference papers
+  status: Published
+  venue: Educational Data Mining (EDM 2015)
+  pages: 588–589
+  url: https://www.educationaldatamining.org/EDM2015/proceedings/poster588-589.pdf
+  sources:
+  - https://openalex.org/W2573339377
+- title: Smart residential load reduction via fuzzy logic, wireless sensors, and smart
+    grid incentives
+  authors:
+  - Azim Keshtkar
+  - Siamak Arzanpour
+  - Fazel Keshtkar
+  - Pouria Ahmadi
+  year: 2015
+  category: Journal articles
+  status: Published
+  venue: Energy and Buildings
+  volume: '104'
+  pages: 165–180
+  doi: 10.1016/j.enbuild.2015.06.068
+  sources:
+  - https://openalex.org/W2196836570
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:M3ejUd6NZC8C
+  - https://orcid.org/0000-0002-7022-6238/work/94402530
+- title: Context-Based Speech Act Classification in Intelligent Tutoring Systems
+  authors:
+  - Borhan Samei
+  - Haiying Li
+  - Fazel Keshtkar
+  - Vasile Rus
+  - Arthur C. Graesser
+  year: 2014
+  category: Conference papers
+  status: Published
+  venue: Intelligent Tutoring Systems
+  volume: '8474'
+  pages: 236–241
+  doi: 10.1007/978-3-319-07221-0_28
+  sources:
+  - https://openalex.org/W261252443
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:YOwf2qJgpHMC
+  - https://orcid.org/0000-0002-7022-6238/work/15241737
+  - https://orcid.org/0000-0002-7022-6238/work/94402528
+  - https://api.crossref.org/works/10.1007/978-3-319-07221-0_28
+  - https://doi.org/10.1007/978-3-319-07221-0_28
+  - https://dblp.org/pid/68/1883.html
+- title: Multi-Document Summarization Using Graph-Based Iterative Ranking Algorithms
+    and Information Theoretical Distortion Measures
+  authors:
+  - Borhan Samei
+  - Marzieh Estiagh
+  - Fazel Keshtkar
+  - Sattar Hashemi
+  year: 2014
+  category: Conference papers
+  status: Published
+  venue: FLAIRS-27
+  pages: 214–218
+  url: https://dblp.uni-trier.de/db/conf/flairs/flairs2014.html#SameiSEEKHH14
+  sources:
+  - https://openalex.org/W2241213756
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:Zph67rFs4hoC
+  - https://orcid.org/0000-0002-7022-6238/work/15241729
+  - https://orcid.org/0000-0002-7022-6238/work/94402524
+  - https://dblp.org/pid/68/1883.html
+- title: Special Track on Applied Natural Language Processing
+  authors:
+  - Fazel Keshtkar
+  - Chutima Boonthum-Denecke
+  year: 2014
+  category: Other scholarly contributions
+  status: Track introduction
+  venue: FLAIRS-27
+  pages: '229'
+  url: https://dblp.uni-trier.de/db/conf/flairs/flairs2014.html#KeshtkarB14
+  sources:
+  - https://openalex.org/W2203815354
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:ULOm3_A8WrAC
+  - https://orcid.org/0000-0002-7022-6238/work/15241731
+  - https://dblp.org/pid/68/1883.html
+- title: The Role of Natural Language and Discourse Processing in Advanced Tutoring
+    Systems
+  authors:
+  - Arthur C. Graesser
+  - Fazel Keshtkar
+  - Haiying Li
+  year: 2014
+  category: Book chapters
+  status: Published
+  venue: The Oxford Handbook of Language and Social Psychology
+  pages: 491–509
+  doi: 10.1093/oxfordhb/9780199838639.013.003
+  sources:
+  - https://openalex.org/W2127704022
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:4DMP91E08xMC
+  - https://doi.org/10.1093/oxfordhb/9780199838639.013.003
+  publisher: Oxford University Press
+- title: Using Data Mining Techniques to Detect the Personality of Players in an Educational
+    Game
+  authors:
+  - Fazel Keshtkar
+  - Candice Burkett
+  - Haiying Li
+  - Arthur C. Graesser
+  year: 2014
+  category: Book chapters
+  status: Published
+  venue: 'Educational Data Mining: Applications and Trends'
+  pages: 125–150
+  doi: 10.1007/978-3-319-02738-8_5
+  sources:
+  - https://openalex.org/W202319970
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:kNdYIx-mwKoC
+  - https://orcid.org/0000-0002-7022-6238/work/15241741
+  - https://orcid.org/0000-0002-7022-6238/work/94402549
+  - https://api.crossref.org/works/10.1007/978-3-319-02738-8_5
+- title: A Bootstrapping Method for Extracting Paraphrases of Emotion Expressions
+    from Texts
+  authors:
+  - Fazel Keshtkar
+  - Diana Inkpen
+  year: 2013
+  category: Journal articles
+  status: Published
+  venue: Computational Intelligence
+  volume: '29'
+  issue: '3'
+  pages: 417–435
+  doi: 10.1111/j.1467-8640.2012.00458.x
+  sources:
+  - https://openalex.org/W2090250652
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:W7OEmFMy1HYC
+  - https://orcid.org/0000-0002-7022-6238/work/15241709
+  - https://orcid.org/0000-0002-7022-6238/work/94402537
+  - https://doi.org/10.1111/j.1467-8640.2012.00458.x
+- title: A Data Mining Approach to Construct Production Rules in an Educational Game
+  authors:
+  - Fazel Keshtkar
+  - Borhan Samei
+  - Brent Morgan
+  - Arthur C. Graesser
+  year: 2013
+  category: Workshop papers
+  status: Published
+  venue: AIED 2013 Workshop Proceedings
+  pages: 11–14
+  url: https://ceur-ws.org/Vol-1009/0302.pdf
+  sources:
+  - https://openalex.org/W2399094869
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:8k81kl-MbHgC
+  - https://orcid.org/0000-0002-7022-6238/work/15241727
+  - https://orcid.org/0000-0002-7022-6238/work/94402523
+- title: A Tool for Speech Act Classification Using Interactive Machine Learning
+  authors:
+  - Borhan Samei
+  - Fazel Keshtkar
+  - Arthur C. Graesser
+  - Vasile Rus
+  year: 2013
+  category: Conference papers
+  status: Published
+  venue: Educational Data Mining (EDM 2013)
+  pages: 406–407
+  url: https://files.eric.ed.gov/fulltext/ED558215.pdf
+  sources:
+  - https://openalex.org/W2405047182
+  - https://orcid.org/0000-0002-7022-6238/work/94402519
+  - https://orcid.org/0000-0002-7022-6238/work/15241713
+  - https://files.eric.ed.gov/fulltext/ED558215.pdf
+- title: 'Automating the Mentor in a Serious Game: A Discourse Analysis Using Finite
+    State Machines'
+  authors:
+  - Brent Morgan
+  - Fazel Keshtkar
+  - Arthur C. Graesser
+  - David Williamson Shaffer
+  year: 2013
+  category: Conference papers
+  venue: Human-Computer Interaction International
+  volume: '374'
+  pages: 591–595
+  doi: 10.1007/978-3-642-39476-8_119
+  status: Published
+  sources:
+  - https://sites.google.com/view/fazel/publications
+  - https://dm.education.wisc.edu/davidshaffer/cv/David%20Williamson%20Shaffer.pdf
+- title: 'AutoMentor: Artificial Intelligent Mentor in Educational Game'
+  authors:
+  - Jin Wang
+  - Haiying Li
+  - Zhiqiang Cai
+  - Fazel Keshtkar
+  - Art Graesser
+  - David Williamson Shaffer
+  year: 2013
+  category: Conference papers
+  status: Published
+  venue: Artificial Intelligence in Education (AIED)
+  pages: 940–941
+  doi: 10.1007/978-3-642-39112-5_154
+  sources:
+  - https://openalex.org/W2155264949
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:5nxA0vEk-isC
+  - https://orcid.org/0000-0002-7022-6238/work/15241724
+  - https://orcid.org/0000-0002-7022-6238/work/94402536
+- title: A hierarchical approach to mood classification in blogs
+  authors:
+  - FAZEL KESHTKAR
+  - DIANA INKPEN
+  year: 2012
+  category: Journal articles
+  status: Published
+  venue: Natural Language Engineering
+  volume: '18'
+  issue: '1'
+  pages: 61–81
+  doi: 10.1017/s1351324911000118
+  sources:
+  - https://openalex.org/W2159087629
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:zYLM7Y9cAGgC
+  - https://orcid.org/0000-0002-7022-6238/work/15241739
+  - https://orcid.org/0000-0002-7022-6238/work/94402541
+  - https://api.crossref.org/works/10.1017/s1351324911000118
+  - https://doi.org/10.1017/s1351324911000118
+- title: Automated Detection of Mentors and Players in an Educational Game
+  authors:
+  - Fazel Keshtkar
+  - Brent Morgan
+  - Arthur C. Graesser
+  year: 2012
+  category: Conference papers
+  status: Published
+  venue: Educational Data Mining (EDM 2012)
+  pages: 212–213
+  url: https://educationaldatamining.org/EDM2012/uploads/procs/Posters/edm2012_poster_6.pdf
+  sources:
+  - https://openalex.org/W2402556194
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:Se3iqnhoufwC
+  - https://orcid.org/0000-0002-7022-6238/work/15241711
+  - https://orcid.org/0000-0002-7022-6238/work/94402520
+- title: Constructing a Personality-Annotated Corpus for Educational Game based on
+    Leary's Rose Framework
+  authors:
+  - Candice Burkett
+  - Fazel Keshtkar
+  - Arthur C. Graesser
+  - Haiying Li
+  year: 2012
+  category: Conference papers
+  status: Published
+  venue: FLAIRS-25
+  pages: 147–150
+  url: https://cdn.aaai.org/ocs/4375/4375-21478-1-PB.pdf
+  sources:
+  - https://openalex.org/W2404040519
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:_FxGoFyzp5QC
+  - https://orcid.org/0000-0002-7022-6238/work/15241708
+  - https://orcid.org/0000-0002-7022-6238/work/94402526
+  - https://dblp.org/pid/68/1883.html
+  - https://cdn.aaai.org/ocs/4375/4375-21478-1-PB.pdf
+- title: Detecting Players Personality Behavior with Any Effort of Concealment
+  authors:
+  - Fazel Keshtkar
+  - Candice Burkett
+  - Arthur Graesser
+  - Haiying Li
+  year: 2012
+  category: Conference papers
+  status: Published
+  venue: Computational Linguistics and Intelligent Text Processing (CICLing)
+  pages: 502–514
+  doi: 10.1007/978-3-642-28601-8_42
+  sources:
+  - https://openalex.org/W28130978
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:eQOLeE2rZwMC
+  - https://orcid.org/0000-0002-7022-6238/work/15241706
+  - https://orcid.org/0000-0002-7022-6238/work/94402538
+- title: Introducing an Intelligent Virtual Suggester and Assessment in Computer Educational
+    Games
+  authors:
+  - Fazel Keshtkar
+  - Ben Morgan
+  - Arthur C. Graesser
+  year: 2012
+  category: Workshop papers
+  venue: ITS 2012 ISGL Workshop
+  url: https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:HDshCWvjkbEC
+  sources:
+  - https://sites.google.com/view/fazel/publications
+  status: Published
+- title: Knowledge-based image segmentation using swarm intelligence techniques
+  authors:
+  - Fazel Keshtkar
+  - Wail Gueaieb
+  - Mehedi Masud
+  year: 2012
+  category: Journal articles
+  status: Published
+  venue: International Journal of Innovative Computing and Applications
+  volume: '4'
+  issue: '2'
+  pages: '75'
+  doi: 10.1504/ijica.2012.046779
+  sources:
+  - https://openalex.org/W2080501520
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:WF5omc3nYNoC
+  - https://orcid.org/0000-0002-7022-6238/work/15241740
+  - https://orcid.org/0000-0002-7022-6238/work/94402534
+- title: Template Authoring Environment for the Automatic Generation of Narrative
+    Content
+  authors:
+  - Maria Fernanda Caropreso
+  - Diana Inkpen
+  - Fazel Keshtkar
+  - Shahzad Khan
+  year: 2012
+  category: Journal articles
+  status: Published
+  venue: The Journal of Interactive Learning Research
+  volume: '23'
+  issue: '3'
+  pages: 227–249
+  url: https://www.learntechlib.org/p/37515/article_37515.pdf
+  sources:
+  - https://openalex.org/W1522771270
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:UebtZRa9Y70C
+  - https://orcid.org/0000-0002-7022-6238/work/15241738
+  - https://orcid.org/0000-0002-7022-6238/work/94402525
+- title: The Components of the Intelligent Virtual Mentoring and Assessment in Computer
+    Education Games for e-Learning
+  authors:
+  - Fazel Keshtkar
+  - David Hatfield
+  - Jin Wang
+  - Zhiqiang Cai
+  - Arthur C. Graesser
+  year: 2012
+  category: Other scholarly contributions
+  venue: FLAIRS-25
+  url: https://cdn.aaai.org/ocs/5298/5298-21612-1-PB.pdf
+  sources:
+  - https://sites.google.com/view/fazel/publications
+  status: Poster abstract
+  pages: '570'
+- title: Using State Transition Networks to Analyze Multi-party Conversations in a
+    Serious Game
+  authors:
+  - Brent Morgan
+  - Fazel Keshtkar
+  - Ying Duan
+  - Padraig Nash
+  - Arthur Graesser
+  year: 2012
+  category: Conference papers
+  status: Published
+  venue: Intelligent Tutoring Systems
+  pages: 162–167
+  doi: 10.1007/978-3-642-30950-2_21
+  sources:
+  - https://openalex.org/W2218758389
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:Y0pCki6q_DkC
+  - https://orcid.org/0000-0002-7022-6238/work/15241703
+  - https://orcid.org/0000-0002-7022-6238/work/94402551
+  - https://api.crossref.org/works/10.1007/978-3-642-30950-2_21
+- title: A Computational Approach to the Analysis and Generation of Emotion in Text
+  authors:
+  - Keshtkar, Fazel
+  year: 2011
+  category: Other scholarly contributions
+  status: Dissertation
+  venue: University of Ottawa
+  doi: 10.20381/ruor-4713
+  sources:
+  - https://openalex.org/W1526475344
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:qjMakFHDy7sC
+  - https://orcid.org/0000-0002-7022-6238/work/15241733
+- title: A Pattern-Based Model for Generating Text to Express Emotion
+  authors:
+  - Fazel Keshtkar
+  - Diana Inkpen
+  year: 2011
+  category: Conference papers
+  status: Published
+  venue: Affective Computing and Intelligent Interaction
+  pages: 11–21
+  doi: 10.1007/978-3-642-24571-8_2
+  sources:
+  - https://openalex.org/W200414342
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:YsMSGLbcyi4C
+  - https://orcid.org/0000-0002-7022-6238/work/15241704
+  - https://orcid.org/0000-0002-7022-6238/work/94402529
+- title: A Corpus-based Method for Extracting Paraphrases of Emotion Terms
+  authors:
+  - Fazel Keshtkar
+  - Diana Inkpen
+  year: 2010
+  category: Workshop papers
+  status: Published
+  venue: NAACL HLT 2010 Workshop on Computational Approaches to Analysis and Generation
+    of Emotion in Text
+  pages: 35–44
+  url: https://aclanthology.org/W10-0205/
+  sources:
+  - https://openalex.org/W2161014506
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:u-x6o8ySG0sC
+  - https://orcid.org/0000-0002-7022-6238/work/15241691
+  - https://dblp.org/pid/68/1883.html
+- title: Analysis and Generation of Emotion in Texts
+  authors:
+  - Diana Inkpen
+  - Fazel Keshtkar
+  - Diman Ghazi
+  year: 2009
+  category: Conference papers
+  status: Published
+  venue: 'Knowledge Engineering: Principles and Techniques (KEPT 2009)'
+  pages: 3–13
+  url: https://www.researchgate.net/profile/Diana_Inkpen/publication/228675951_Analysis_and_generation_of_emotion_in_texts/links/5435c7500cf2dc341db2d152.pdf
+  sources:
+  - https://openalex.org/W2340668623
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:Tyk-4Ss8FVUC
+  - https://orcid.org/0000-0002-7022-6238/work/15241701
+- title: Automatic generation of narrative content for digital games
+  authors:
+  - Maria Fernanda Caropreso
+  - Diana Inkpen
+  - Shahzad Khan
+  - Fazel Keshtkar
+  year: 2009
+  category: Conference papers
+  status: Published
+  venue: International Conference on Natural Language Processing and Knowledge Engineering
+    (NLPKE)
+  pages: 1–8
+  doi: 10.1109/nlpke.2009.5313787
+  sources:
+  - https://openalex.org/W2151083440
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:IjCSPb-OGe4C
+  - https://orcid.org/0000-0002-7022-6238/work/15241700
+  - https://orcid.org/0000-0002-7022-6238/work/94402544
+  - https://api.crossref.org/works/10.1109/nlpke.2009.5313787
+- title: Novice-Friendly Natural Language Generation Template Authoring Environment
+  authors:
+  - Maria Fernanda Caropreso
+  - Diana Inkpen
+  - Shahzad Khan
+  - Fazel Keshtkar
+  year: 2009
+  category: Conference papers
+  status: Published
+  venue: Advances in Artificial Intelligence (Canadian AI)
+  pages: 195–198
+  doi: 10.1007/978-3-642-01818-3_22
+  sources:
+  - https://openalex.org/W1550112646
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:2osOgNQ5qMEC
+  - https://orcid.org/0000-0002-7022-6238/work/15241697
+  - https://orcid.org/0000-0002-7022-6238/work/94402532
+- title: Structured Query Translation in Peer to Peer Database Sharing Systems
+  authors:
+  - Mehedi Masud
+  - Fazel Keshtkar
+  year: 2009
+  category: Journal articles
+  status: Published
+  venue: Data Science Journal
+  volume: '8'
+  pages: 209–216
+  doi: 10.2481/dsj.008-011
+  sources:
+  - https://openalex.org/W2132929844
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:mB3voiENLucC
+  - https://orcid.org/0000-0002-7022-6238/work/15241742
+  - https://orcid.org/0000-0002-7022-6238/work/94402550
+  - https://api.crossref.org/works/10.2481/dsj.008-011
+- title: Using sentiment orientation features for mood classification in blogs
+  authors:
+  - Fazel Keshtkar
+  - Diana Inkpen
+  year: 2009
+  category: Conference papers
+  status: Published
+  venue: International Conference on Natural Language Processing and Knowledge Engineering
+    (NLPKE)
+  pages: 1–6
+  doi: 10.1109/nlpke.2009.5313734
+  sources:
+  - https://openalex.org/W2166131245
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:u5HHmVD_uO8C
+  - https://orcid.org/0000-0002-7022-6238/work/15241671
+  - https://orcid.org/0000-0002-7022-6238/work/94402546
+- title: Visual development process for automatic generation of digital games narrative
+    content
+  authors:
+  - Maria Fernanda Caropreso
+  - Diana Inkpen
+  - Shahzad Khan
+  - Fazel Keshtkar
+  year: 2009
+  category: Workshop papers
+  status: Published
+  venue: Workshop on Language Generation and Summarisation
+  pages: 59–62
+  doi: 10.3115/1708155.1708166
+  open_url: https://dl.acm.org/doi/pdf/10.5555/1708155.1708166
+  sources:
+  - https://openalex.org/W1988542381
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:9yKSN-GCB0IC
+  - https://orcid.org/0000-0002-7022-6238/work/15241696
+- title: 'Conventional and Agent-Based Image Segmentation Algorithms: A Comparative
+    Study'
+  authors:
+  - Fazel Keshtkar
+  - Wail Gueaieb
+  year: 2006
+  category: Conference papers
+  venue: 
+  url: https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:0EnyYjriUFMC
+  sources:
+  - https://sites.google.com/view/fazel/publications
+  status: Conference venue requires confirmation
+- title: Segmentation of Dental Radiographs Using a Swarm Intelligence Approach
+  authors:
+  - Fazel Keshtkar
+  - Wail Gueaieb
+  year: 2006
+  category: Conference papers
+  status: Published
+  venue: Conference proceedings - Canadian Conference on Electrical and Computer Engineering
+  pages: 328–331
+  doi: 10.1109/ccece.2006.277656
+  sources:
+  - https://openalex.org/W2140768515
+  - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:d1gkVwhDpl0C
+  - https://orcid.org/0000-0002-7022-6238/work/15241693
+  - https://orcid.org/0000-0002-7022-6238/work/94402545
+- title: An Agent-Based Model for Image Segmentation
+  authors:
+  - Fazel Keshtkar
+  - Wail Gueaieb
+  - Anthony White
+  year: 2005
+  category: Conference papers
+  venue: 13th Multi-disciplinary Iranian Researchers Conference in Europe
+  url: https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:UeHWp8X0CEIC
+  sources:
+  - https://sites.google.com/view/fazel/publications
+  status: Published

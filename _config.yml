@@ -1,0 +1,37 @@
+title: Dr. Fazel Keshtkar, Ph.D.
+short_title: Dr. Fazel Keshtkar
+description: Research, teaching, and academic leadership in computer science at St. John’s University.
+lang: en
+url: "https://fazelk.github.io"
+baseurl: ""
+site_theme: default
+include: [_pages]
+exclude: [Gemfile, Gemfile.lock, README.md, LICENSE, docs, vendor, .obsidian, .github]
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: academic
+portrait: /assets/images/fazel-keshtkar.jpeg
+kramdown:
+  input: Kramdown
+academic_profiles:
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=_yw77_sAAAAJ
+    icon: googlescholar
+  - name: ORCID
+    url: https://orcid.org/0000-0002-7022-6238
+    icon: orcid
+  - name: DBLP
+    url: https://dblp.org/pid/68/1883.html
+    icon: dblp
+  - name: ResearchGate
+    url: https://www.researchgate.net/profile/Fazel-Keshtkar
+    icon: researchgate
+research_interests:
+  - Artificial Intelligence
+  - Large Language Models and NLP
+  - Machine Learning
+  - Generative AI
+  - AI in Education

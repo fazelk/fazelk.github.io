@@ -1,0 +1,32 @@
+main:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
+  - title: Projects
+    url: /projects/
+  - title: Teaching
+    url: /teaching/
+  - title: CV
+    url: /cv/
+sections:
+  - title: About
+    anchor: about
+  - title: Research Areas
+    anchor: research-areas
+  - title: NLP Group & Research
+    url: /nlp-group-research/
+  - title: People
+    url: /people/
+  - title: Academic Leadership
+    anchor: academic-leadership
+  - title: Students & Mentoring
+    anchor: students-and-mentoring
+  - title: Professional Service
+    anchor: professional-service
+  - title: News
+    anchor: news
+  - title: Contact
+    anchor: contact
