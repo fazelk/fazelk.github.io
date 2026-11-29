@@ -112,8 +112,11 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 8 — Remaining academic pages | Included in the Stage 10 release. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
 | 9 — Final content and quality review | Completed locally. The audit checked academic records, responsive layouts, accessibility basics, navigation, publication controls, and link availability. Included in the Stage 10 release. |
 | 10 — Final deployment | Deployed November 29, 2026. GitHub Actions build and deployment passed, and the public site was verified at desktop, tablet, and mobile widths. |
-| 11 — SEO & academic discoverability | Implemented locally. Canonical URLs, page and social metadata, academic structured data, and crawler files are ready for review. Search Console verification and sitemap submission follow deployment approval. |
+| 11 — SEO & academic discoverability | Deployed in Stage 12. Canonical URLs, page and social metadata, academic structured data, sitemap, and crawler rules are live. |
+| 12 — Google Search Console verification | Deployed November 29, 2026. The live homepage verification tag, sitemap, and robots file were confirmed. Search Console property verification and sitemap submission remain pending. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
 
 The November 29, 2026 release deployed website commit `f1332f9c12ff42ab49a3c2a98858ec3a01d3538c` from `master`. [GitHub Actions deployment succeeded](https://github.com/fazelk/fazelk.github.io/actions/runs/46271039583). [Public website](https://fazelk.github.io/).
+
+The Stage 12 release published website commit `c4663469159abc8a3f137460bb479ec286990513` from `master` on November 29, 2026. [GitHub Actions deployment succeeded](https://github.com/fazelk/fazelk.github.io/actions/runs/46274088787).
