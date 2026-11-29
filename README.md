@@ -96,4 +96,4 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 2.2 — Academic introduction | Complete. The homepage uses the approved two-tone academic introduction. |
 | 3 — Projects page visual refinement | Complete. The approved Codify and Mathside visuals are optimized inline images. |
 
-GitHub Pages deployment from `master` is pending verification.
+GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
