@@ -1,0 +1,84 @@
+{% assign person_id = '/' | absolute_url | append: '#person' %}
+{% assign identity = site.academic_identity %}
+{% assign research_topics = site.research_interests | concat: identity.additional_research_topics %}
+{% capture schema %}
+{
+  "@context": "https://schema.org",
+  {% case page.seo_schema %}
+  {% when 'profile' %}
+  "@type": "ProfilePage",
+  "name": {{ seo_title | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ person_id | jsonify }},
+    "name": {{ identity.name | jsonify }},
+    "honorificPrefix": "Dr.",
+    "honorificSuffix": "Ph.D.",
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ social_image | jsonify }},
+    "jobTitle": {{ identity.job_title | jsonify }},
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ identity.affiliation.name | jsonify }},
+      "url": {{ identity.affiliation.url | jsonify }}
+    },
+    "knowsAbout": {{ research_topics | jsonify }},
+    "sameAs": {{ site.academic_profiles | map: 'url' | jsonify }}
+  }
+  {% when 'publications' %}
+  "@type": "ItemList",
+  "name": {{ page.title | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "itemListElement": [
+    {% assign publications = site.data.publications | sort: 'year' | reverse %}
+    {% for paper in publications %}
+    {% assign paper_url = paper.url %}
+    {% if paper.doi %}{% assign paper_url = paper.doi | prepend: 'https://doi.org/' %}{% endif %}
+    {
+      "@type": "ListItem",
+      "position": {{ forloop.index }},
+      "item": {
+        "@type": {% if paper.status == 'Published' %}{% case paper.category %}{% when 'Journal articles', 'Conference papers', 'Workshop papers' %}"ScholarlyArticle"{% when 'Book chapters' %}"Chapter"{% else %}"CreativeWork"{% endcase %}{% else %}"CreativeWork"{% endif %},
+        "name": {{ paper.title | jsonify }},
+        {% if paper_url %}"url": {{ paper_url | jsonify }},{% endif %}
+        {% if paper.venue and paper.status == 'Published' %}"isPartOf": { "@type": "CreativeWork", "name": {{ paper.venue | jsonify }} },{% endif %}
+        {% if paper.status == 'Published' %}"datePublished": {{ paper.year | append: '' | jsonify }},{% endif %}
+        "author": [
+          {% for author in paper.authors %}
+          { "@type": "Person", "name": {{ author | jsonify }}{% if author == identity.name %}, "@id": {{ person_id | jsonify }}{% endif %} }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ]
+      }
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+  {% when 'projects' %}
+  "@type": "ItemList",
+  "name": {{ page.title | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "itemListElement": [
+    {% for project in site.data.projects %}
+    {% capture project_anchor %}/projects/#{{ project.title | slugify }}{% endcapture %}
+    {
+      "@type": "ListItem",
+      "position": {{ forloop.index }},
+      "item": {
+        "@type": "ResearchProject",
+        "name": {{ project.title | jsonify }},
+        "description": {{ project.summary | jsonify }},
+        "url": {{ project.detail | default: project_anchor | absolute_url | jsonify }}
+      }
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+  {% when 'project' %}
+  {% assign project = site.data.projects | where: 'detail', page.url | first %}
+  "@type": "ResearchProject",
+  "name": {{ project.title | jsonify }},
+  "description": {{ project.summary | jsonify }},
+  "url": {{ canonical_url | jsonify }}
+  {% endcase %}
+}
+{% endcapture %}
+<script type="application/ld+json">{{ schema | strip | replace: '</', '<\/' }}</script>

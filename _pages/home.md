@@ -1,6 +1,7 @@
 ---
 title: Home
 permalink: /
+seo_schema: profile
 profile_education:
   - {title: Ph.D. in Computer Science, institution: University of Ottawa, year: 2011}
   - {title: M.Sc. in Computer Science, institution: University of Ottawa, year: 2007}

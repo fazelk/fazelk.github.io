@@ -1,7 +1,7 @@
 <li>
   <h3>{% if include.entry.url and include.entry.source_label == nil %}<a href="{{ include.entry.url | escape }}">{{ include.entry.role | escape }}</a>{% else %}{{ include.entry.role | escape }}{% endif %}</h3>
   {% if include.entry.period %}<p class="entry-meta">{{ include.entry.period | escape }}</p>{% endif %}
-  <p>{{ include.entry.detail | escape }}</p>
+  {% if include.entry.detail %}<p>{{ include.entry.detail | escape }}</p>{% endif %}
   {% if include.entry.url and include.entry.source_label %}
     <p><a href="{{ include.entry.url | escape }}">{{ include.entry.source_label | escape }}</a></p>
   {% endif %}

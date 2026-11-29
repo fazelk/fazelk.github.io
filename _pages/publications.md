@@ -1,6 +1,8 @@
 ---
 title: Publications
 permalink: /publications/
+seo_schema: publications
+description: Search Fazel Keshtkar’s academic publications on natural language processing, machine learning, affective computing, and intelligent tutoring systems.
 academic_page: true
 intro: Recent publications and the complete bibliography, with author lists, venues, and source links.
 related:
@@ -78,7 +80,7 @@ related:
 
 {% include academic-profiles.html %}
 
-[Original publications archive](https://sites.google.com/view/fazel/publications)
+[Earlier publication listings](https://sites.google.com/view/fazel/publications)
 
 </div>
 

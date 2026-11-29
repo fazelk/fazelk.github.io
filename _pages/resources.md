@@ -29,7 +29,7 @@ resource_groups:
 related:
   - {title: NLP Group & Research, url: /nlp-group-research/}
   - {title: Teaching, url: /teaching/}
-  - {title: Complete legacy resource directory, url: 'https://sites.google.com/view/fazel/resources'}
+  - {title: Resource archive, url: 'https://sites.google.com/view/fazel/resources'}
 ---
 
 {% for group in page.resource_groups %}
@@ -46,7 +46,5 @@ related:
 </div>
 
 {% endfor %}
-
-The original resource directory includes additional historical links.
 
 {% include related-pages.html %}

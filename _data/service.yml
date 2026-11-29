@@ -12,7 +12,6 @@
       source_label: FLAIRS-39 (2026) Conference Program
     - role: Director, Florida Artificial Intelligence Research Society
       period: Elected 2025
-      detail: Listed as a director in the society’s corporate records.
       url: https://www.flairs.com/corporate
     - role: Conference Co-Chair — FLAIRS-36
       period: 2023 · Clearwater Beach, Florida
@@ -25,19 +24,23 @@
 - category: Editorial and reviewing
   entries:
     - role: ACM Digital Government Research and Practice
-      detail: ACM identified Dr. Keshtkar as Information Director at the journal’s launch.
+      detail: Dr. Keshtkar served as Information Director at the journal’s launch.
       url: https://www.acm.org/binaries/content/assets/press-releases/2020/february/dgov-launches.pdf
-    - role: Program committees and peer review
-      detail: The university faculty profile records committee and reviewing work in NLP and educational AI, including ACL, NAACL, EACL, Canadian AI, ITS, AIED, and EDM.
+    - role: Program Committee Membership & Peer Review
+      detail: Dr. Keshtkar has served for several years on program committees and as a peer reviewer for international conferences, workshops, and scholarly journals in artificial intelligence, natural language processing, machine learning, and related computing disciplines. His ongoing service supports research quality and scholarly exchange across the computing research community.
       url: https://www.stjohns.edu/academics/faculty/fazel-keshtkar
+      source_label: University faculty profile and conference service
 - category: Accreditation and university service
   entries:
     - role: ABET Program Evaluator
-      detail: Public credential for program evaluation.
       url: https://www.credly.com/badges/efb8f954-e9fc-467f-b0fa-74c254b88637/public_url
     - role: Faculty Development Committee
-      detail: The St. John’s Teaching Café lists Dr. Keshtkar as a committee member for its December 2024 workshop on AI tools for course slides.
+      period: December 2024
+      detail: Served on the St. John’s Teaching Café committee for a workshop on using AI tools to prepare course slides.
       url: https://www.stjohns.edu/academics/schools/college-professional-studies/signature-series/teaching-cafe
-    - role: Earlier institutional service
-      detail: The legacy service page records service on the Students and Faculty Engagement program and as chair of the college Information Resource Committee beginning in 2016.
-      url: https://sites.google.com/view/fazel/service
+- category: Previous institutional service
+  entries:
+    - role: Information Resource Committee — Chair
+      period: College of Professional Studies, St. John’s University · Began in 2016
+    - role: Students and Faculty Engagement (SAFE) Program — Member
+      period: St. John’s University · Began in 2016

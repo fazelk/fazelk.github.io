@@ -1,6 +1,8 @@
 ---
-title: Biography & Contact
+title: About & Contact
 permalink: /biography-contact/
+seo_schema: profile
+description: Biography and contact information for Dr. Fazel Keshtkar, Professor of Computer Science and AI Faculty Fellow at St. John’s University.
 academic_page: true
 intro: Dr. Fazel Keshtkar, Ph.D. · Professor of Computer Science, St. John’s University
 related:
@@ -13,7 +15,8 @@ related:
 
 <div class="academic-section" markdown="1">
 
-## Academic Biography
+## Biography
+{: #academic-biography}
 
 Dr. Fazel Keshtkar is a Professor of Computer Science at St. John’s University, where he teaches and conducts research in artificial intelligence and machine learning. He earned his M.Sc. and Ph.D. in computer science at the University of Ottawa, where he also holds an adjunct appointment in the School of Electrical Engineering and Computer Science. Before joining St. John’s, he worked with Dr. Arthur C. Graesser on intelligent tutoring systems as a Research Scientist at the University of Memphis’s Institute for Intelligent Systems and taught computer science at Southeast Missouri State University. [Academic appointments and education]({{ '/cv/' | relative_url }})
 
@@ -23,19 +26,23 @@ Dr. Keshtkar’s research connects artificial intelligence, natural language pro
 
 <div class="academic-section" markdown="1">
 
-## Contact
+## Contact Information
+{: #contact}
 
 [keshtkaf@stjohns.edu](mailto:keshtkaf@stjohns.edu)
 
 St. John’s University · 8000 Utopia Parkway · Queens, NY 11439
 
-[University faculty profile](https://www.stjohns.edu/academics/faculty/fazel-keshtkar) · [Prospective Students & Researchers]({{ '/people/' | relative_url }}#students-and-mentoring)
+[Prospective Students & Researchers]({{ '/people/' | relative_url }}#students-and-mentoring)
 
 </div>
 
 <div class="academic-section" markdown="1">
 
-## Academic Profiles
+## Academic & Research Profiles
+{: #academic-profiles}
+
+[St. John’s University faculty profile](https://www.stjohns.edu/academics/faculty/fazel-keshtkar)
 
 {% include academic-profiles.html %}
 

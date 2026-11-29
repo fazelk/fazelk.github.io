@@ -65,7 +65,7 @@ related:
 
 ## News Archive
 
-[Earlier announcements in the original news archive](https://sites.google.com/view/fazel/previous_news)
+[Earlier news and announcements](https://sites.google.com/view/fazel/previous_news)
 
 </div>
 

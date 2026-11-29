@@ -1,6 +1,6 @@
 title: Dr. Fazel Keshtkar, Ph.D.
 short_title: Dr. Fazel Keshtkar
-description: Research, teaching, and academic leadership in computer science at St. John’s University.
+description: Dr. Fazel Keshtkar is a Professor of Computer Science at St. John’s University, researching artificial intelligence, large language models, and intelligent tutoring systems.
 lang: en
 url: "https://fazelk.github.io"
 baseurl: ""
@@ -14,6 +14,15 @@ defaults:
     values:
       layout: academic
 portrait: /assets/images/fazel-keshtkar.jpeg
+academic_identity:
+  name: Fazel Keshtkar
+  job_title: Professor of Computer Science
+  additional_research_topics:
+    - Intelligent Tutoring Systems
+  affiliation:
+    name: St. John’s University
+    url: https://www.stjohns.edu/
+google_site_verification: "78Gr3rTKRkWW_Cd1Ws3DFDMqKUw4yYCATXMov6r-p3c"
 kramdown:
   input: Kramdown
 academic_profiles:

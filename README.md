@@ -86,6 +86,14 @@ The desktop header and workspace use the same sidebar width. The navigation star
 
 Stage B2 uses the existing academic layout and adds page-scoped styles through `academic_page: true` in front matter. Entries, related links, and project-detail sections use reusable includes. Publication filters operate on the existing bibliography rendered by Jekyll, so all records remain readable without JavaScript. Preview routes are directly reviewable. The shared navigation is maintained in `_data/navigation.yml`.
 
+## Search metadata and Search Console
+
+- The shared layout uses each page’s `description` when present and falls back to its existing `intro` or the site description. Set `seo_title` only when the search title needs to differ from the visible heading. Canonical and social URLs use the production site URL in `_config.yml`.
+- Update academic identity and profile links in `_config.yml`. Structured publication and project records use the existing data files. The production sitemap lists indexable HTML pages. Development builds emit `noindex` and disallow crawling. To omit a page from both indexing and the production sitemap, set `noindex: true`.
+- After deployment approval, add `https://fazelk.github.io/` as a **URL prefix** property in [Google Search Console](https://search.google.com/search-console/).
+- Choose **HTML tag** verification. Copy only the tag’s `content` value into `google_site_verification` in `_config.yml`. Deploy the approved build, then select **Verify**. Keep the verification value in place.
+- Confirm that `https://fazelk.github.io/sitemap.xml` opens publicly. In Search Console, select **Sitemaps** and submit `sitemap.xml`. Use **URL Inspection** to check the homepage and other priority pages. [Ownership verification](https://support.google.com/webmasters/answer/9008080) · [Sitemap submission](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+
 ## Our Development Roadmap
 
 | Stage | Status |
@@ -104,6 +112,7 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 8 — Remaining academic pages | Included in the Stage 10 release. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
 | 9 — Final content and quality review | Completed locally. The audit checked academic records, responsive layouts, accessibility basics, navigation, publication controls, and link availability. Included in the Stage 10 release. |
 | 10 — Final deployment | Deployed November 29, 2026. GitHub Actions build and deployment passed, and the public site was verified at desktop, tablet, and mobile widths. |
+| 11 — SEO & academic discoverability | Implemented locally. Canonical URLs, page and social metadata, academic structured data, and crawler files are ready for review. Search Console verification and sitemap submission follow deployment approval. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
 

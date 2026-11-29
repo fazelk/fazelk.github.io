@@ -1,6 +1,7 @@
 ---
 title: NLP Group & Research
 permalink: /nlp-group-research/
+description: The St. John’s University NLP Group studies language models, generative AI, sentiment and emotion analysis, and intelligent systems.
 academic_page: true
 editorial_sections: true
 intro: St. John’s University · Division of Computer Science, Mathematics, and Science
@@ -43,7 +44,7 @@ The Natural Language Processing (NLP) Group at St. John’s University studies h
 
 [Codify AI and adaptive tutoring]({{ '/projects/codify/' | relative_url }}) studies how a Socratic tutor can adapt its guidance to programming learners and how that support can be evaluated. The [AI Faculty Fellowship announcement](https://www.stjohns.edu/news-media/news/2026-11-18/st-johns-names-three-inaugural-ai-faculty-fellows) describes the project’s focus on personalized and accessible programming education. The [AI Tutors & Intelligent Tutoring Systems]({{ '/research/ai-tutors/' | relative_url }}) page describes the teaching methods and evaluation questions behind this work.
 
-The current [Projects portfolio]({{ '/projects/' | relative_url }}#current-research-projects) also documents graduate thesis research on conversational data analysis with multi-agent language models.
+The current [Projects portfolio]({{ '/projects/' | relative_url }}#current-research-projects) includes graduate thesis research on conversational data analysis with multi-agent language models.
 
 </div>
 
@@ -56,7 +57,7 @@ The current [Projects portfolio]({{ '/projects/' | relative_url }}#current-resea
 - [Robot dialogue in healthcare]({{ '/projects/' | relative_url }}#robot-dialogue-in-healthcare) explored a multimodal interaction framework using the Pepper social robot.
 - [Public-health signals in social media]({{ '/projects/' | relative_url }}#public-health-signals-in-social-media) examined whether language patterns in social posts could help identify potential disease-outbreak signals.
 
-[Research Projects]({{ '/projects/' | relative_url }}) · [Original NLP Group archive](https://sites.google.com/view/fazel/nlp-group-research)
+[Research Projects]({{ '/projects/' | relative_url }})
 
 </div>
 
@@ -65,9 +66,9 @@ The current [Projects portfolio]({{ '/projects/' | relative_url }}#current-resea
 ## Research Collaborations
 {: #research-team-and-collaborators}
 
-[Dr. Fazel Keshtkar](https://www.stjohns.edu/academics/faculty/fazel-keshtkar) leads the group. Documented collaborations include earlier research with Diana Inkpen on emotion expressions in text and undergraduate research with Neelesh Rastogi on healthcare robot dialogue and social-media outbreak signals.
+[Dr. Fazel Keshtkar](https://www.stjohns.edu/academics/faculty/fazel-keshtkar) leads the group. He collaborated with Diana Inkpen on emotion expressions in text and with undergraduate researcher Neelesh Rastogi on healthcare robot dialogue and social-media outbreak signals.
 
-See [People]({{ '/people/' | relative_url }}) for documented student research, alumni, and faculty collaborations, or [mentoring and research inquiries]({{ '/people/' | relative_url }}#students-and-mentoring) for guidance on getting involved.
+See [People]({{ '/people/' | relative_url }}) for student research, alumni, and faculty collaborations, or [mentoring and research inquiries]({{ '/people/' | relative_url }}#students-and-mentoring) for guidance on getting involved.
 
 </div>
 

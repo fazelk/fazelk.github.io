@@ -46,9 +46,7 @@ related:
 {% endfor %}
 </ul>
 
-### Proposal Activity
-
-The [original academic biography](https://sites.google.com/view/fazel/bio) describes planned NSF proposals under the RITEL and CISE core programs. Submission and award status remain unconfirmed.
+<span id="proposal-activity"></span>
 
 </div>
 
@@ -61,12 +59,12 @@ The [original academic biography](https://sites.google.com/view/fazel/bio) descr
     <h3>ABET Program Evaluator</h3>
     <p class="entry-meta">ABET</p>
     <p>Professional credential for evaluating academic programs against ABET accreditation criteria.</p>
-    <p><a href="https://www.credly.com/badges/efb8f954-e9fc-467f-b0fa-74c254b88637/public_url">Verify the ABET credential</a></p>
+    <p><a href="https://www.credly.com/badges/efb8f954-e9fc-467f-b0fa-74c254b88637/public_url">ABET Program Evaluator credential</a></p>
   </li>
   <li>
     <h3>Information Director, ACM Digital Government: Research and Practice</h3>
     <p class="entry-meta">Association for Computing Machinery · February 2020</p>
-    <p>ACM named Dr. Keshtkar as Information Director in the journal’s launch announcement.</p>
+    <p>Dr. Keshtkar served as Information Director at the journal’s launch.</p>
     <p><a href="https://www.eurekalert.org/news-releases/670005">ACM launch announcement</a></p>
   </li>
 </ul>

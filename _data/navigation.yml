@@ -12,9 +12,6 @@ main:
   - title: CV
     url: /cv/
 sections:
-  - title: About
-    url: /biography-contact/
-    anchor: about
   - title: Research Areas
     url: /research/
   - title: Grants & Awards
@@ -34,6 +31,5 @@ sections:
     url: /service/
   - title: News
     url: /news/
-  - title: Contact
+  - title: About & Contact
     url: /biography-contact/
-    anchor: contact

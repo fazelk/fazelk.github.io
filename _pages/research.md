@@ -1,6 +1,7 @@
 ---
 title: Research
 permalink: /research/
+description: Fazel Keshtkar researches AI and machine learning, large language models and NLP, generative and agentic AI, affective computing, and intelligent tutoring systems.
 academic_page: true
 research_editorial:
   kicker: Research & Innovation

@@ -16,8 +16,8 @@ people:
         links:
           - {title: Academic biography, url: '/biography-contact/#about'}
           - {title: Codify research project, url: '/projects/codify/'}
-  - heading: Current Graduate Students
-    note: The original People page lists these students as current, in the order shown. Current enrollment and thesis completion are pending confirmation. Project details for Even Cortez are also pending confirmation.
+  - heading: Graduate Student Research
+    anchor: current-graduate-students
     profile_list_id: masters-thesis-students
     members:
       - name: Vincent Dimitri Onguene Fouda
@@ -31,12 +31,11 @@ people:
         links:
           - {title: Conversational Data Analytics Assistant, url: '/projects/#conversational-data-analytics-assistant'}
       - {name: Even Cortez, role: M.S. in Artificial Intelligence and Data Science}
-  - heading: Current Undergraduate Research Students
-    note: The original People page listed these students as current. Enrollment and active research status are pending confirmation.
+  - heading: Undergraduate Student Research
+    anchor: current-undergraduate-research-students
     members:
       - name: Janece
         role: Undergraduate, Computer Science
-        note: The archive gives a first name only. Full name and project details are pending confirmation.
       - name: Giovanna Guerriero
         role: Undergraduate, Communication
         detail: Automated Résumé Screening and Employment Barriers for Low-Income Job Seekers
@@ -85,8 +84,6 @@ people:
         links:
           - {title: LinkedIn, url: 'https://www.linkedin.com/in/vince-monte/'}
       - {name: Ledong Shi, detail: Research on semantics and collocations in food reviews.}
-  - heading: Research Assistants
-    note: Research assistant appointments are pending confirmation.
   - heading: Research Collaborators
     members:
       - name: Syed Ahmad Chan Bukhari
@@ -105,7 +102,6 @@ people:
 related:
   - {title: NLP Group & Research, url: /nlp-group-research/}
   - {title: Research Projects, url: /projects/}
-  - {title: Original People archive, url: 'https://sites.google.com/view/fazel/people'}
 ---
 
 {% for group in page.people %}
@@ -113,8 +109,6 @@ related:
 
 ## {{ group.heading }}
 {% if group.anchor %}{: #{{ group.anchor }}}{% endif %}
-
-{% if group.note %}{{ group.note }}{% endif %}
 
 {% if group.members %}
 <ul class="people-profiles"{% if group.profile_list_id %} id="{{ group.profile_list_id | escape }}"{% endif %}>
@@ -127,6 +121,7 @@ related:
 </div>
 
 {% endfor %}
+<span id="research-assistants" hidden></span>
 <div class="academic-section" markdown="1">
 
 ## Prospective Students & Researchers

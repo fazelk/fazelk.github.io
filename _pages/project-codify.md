@@ -1,6 +1,9 @@
 ---
 title: Codify AI and adaptive AI tutoring
 permalink: /projects/codify/
+seo_schema: project
+seo_title: Codify AI Tutor
+description: Codify AI Tutor uses Socratic dialogue to guide programming practice. The research examines how to adapt explanations and feedback to individual learners.
 layout: project-detail
 academic_page: true
 intro: An active research project on Socratic programming tutoring and adaptive learning.

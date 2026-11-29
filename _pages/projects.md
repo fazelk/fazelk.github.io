@@ -1,6 +1,8 @@
 ---
 title: Projects
 permalink: /projects/
+seo_schema: projects
+description: Research projects by Fazel Keshtkar, including Codify AI Tutor, Mathside AI, conversational data analytics, and human–AI interaction.
 academic_page: true
 editorial_sections: true
 intro: Research projects in intelligent tutoring, generative AI, language technologies, and human–AI interaction.
@@ -14,8 +16,6 @@ related:
 <div class="academic-section" markdown="1">
 
 ## Current Research Projects
-
-The current portfolio includes active and developing AI tutoring projects and documented graduate research.
 
 <ul class="entry-list project-list">
 {% for project in site.data.projects %}

@@ -1,6 +1,7 @@
 ---
 title: AI Tutors & Intelligent Tutoring Systems (ITS)
 permalink: /research/ai-tutors/
+description: Research on AI in education and intelligent tutoring systems, including adaptive programming support with Codify AI Tutor and mathematics tutoring with Mathside AI.
 academic_page: true
 editorial_sections: true
 intro: Designing and evaluating adaptive AI tutors for programming and mathematics education.

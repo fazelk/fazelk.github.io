@@ -23,7 +23,7 @@ related:
 
 ## Program Directorship
 
-Both graduate directorships began in 2025. [Original appointment record](https://sites.google.com/view/fazel/)
+Both graduate directorships began in 2025.
 
 - **Program Director**{:.academic-label}, [M.S. in Computer Science](https://www.stjohns.edu/academics/programs/computer-science-master-science).
 - **Program Director**{:.academic-label}, [M.S. in Artificial Intelligence & Data Science](https://www.stjohns.edu/academics/programs/artificial-intelligence-and-data-science-master-science-ms).
@@ -58,7 +58,7 @@ The graduate Data Science program earned ABET accreditation in 2025. [University
 
 ## Previous Leadership Roles
 
-**Former Program Director**, B.S. in Information Technology, St. John’s University (2024–2025). [Original appointment record](https://sites.google.com/view/fazel/)
+**Former Program Director**, B.S. in Information Technology, St. John’s University (2024–2025).
 
 </div>
 

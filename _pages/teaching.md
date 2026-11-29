@@ -31,7 +31,7 @@ St. John’s University
 
 <ul class="entry-list course-list">
   <li><span class="course-code">CUS 715</span> <strong>Algorithms and Theory of Computation</strong><span class="course-description">Algorithm design and complexity, including divide and conquer, dynamic programming, and computability.</span></li>
-  <li><span class="course-code">CUS 752 / 1179</span> <strong>Machine Learning</strong><span class="entry-meta">Spring 2020. The legacy teaching page lists both course numbers.</span></li>
+  <li><span class="course-code">CUS 752 / 1179</span> <strong>Machine Learning</strong><span class="entry-meta">Spring 2020</span></li>
   <li><span class="course-code">CUS 791</span> <strong>Data Mining and Predictive Analysis Internship</strong><span class="entry-meta">Spring 2020.</span><span class="course-description">Practical experience applying data science methods in an internship.</span></li>
   <li><span class="course-code">CUS 640</span> <strong>Natural Language and Text Processing</strong><span class="entry-meta">Spring 2019 and 2018.</span><span class="course-description">Methods for processing human language, evaluating NLP tasks, and learning from annotated text.</span></li>
   <li><span class="course-code">CUS 620</span> <strong>Programming for Data Analytics (Python)</strong><span class="entry-meta">Fall 2019, 2017, and 2016.</span></li>
@@ -121,7 +121,7 @@ St. John’s University
 - **NLP and information retrieval** — [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), [Introduction to Information Retrieval](https://www.cis.uni-muenchen.de/publikationen/introduction-to-information-retrieval.html), and the [ACL Anthology](https://aclanthology.org/).
 - **Machine learning** — [An Introduction to Statistical Learning](https://www.statlearning.com/), [Probabilistic Machine Learning](https://probml.github.io/pml-book/book1.html), and [Dive into Deep Learning](https://d2l.ai/).
 - **Data and tools** — [UCI Machine Learning Repository](https://archive.ics.uci.edu/), [Google Dataset Search](https://datasetsearch.research.google.com/), [spaCy course](https://course.spacy.io/en/), and [PyTorch tutorials](https://pytorch.org/tutorials/).
-- [Legacy resource archive](https://sites.google.com/view/fazel/resources)
+- [Additional academic resources]({{ '/resources/' | relative_url }})
 
 </div>
 

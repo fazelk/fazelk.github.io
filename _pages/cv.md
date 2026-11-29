@@ -27,7 +27,7 @@ appointments:
     period: 2011–2013
     role: Research Scientist, Institute for Intelligent Systems
 related:
-  - {title: Biography & Contact, url: /biography-contact/}
+  - {title: About & Contact, url: /biography-contact/}
   - {title: Research projects, url: /projects/}
 ---
 

@@ -395,7 +395,8 @@ body.academic-site {
   font-variant-numeric: tabular-nums;
 }
 @media (width > 64rem) {
-  .home-frame {
+  .home-frame,
+  .site-welcome-home {
     max-width: max(43rem, 83%);
   }
 }
@@ -410,6 +411,31 @@ body.academic-site {
   font-size: .85rem;
   line-height: 1.25;
   text-underline-offset: .15em;
+}
+.site-welcome {
+  margin: 0 0 .4rem;
+  padding: .15rem .65rem;
+  background: var(--ivory);
+  color: #365675;
+  font: italic .85rem/1.4 Georgia, serif;
+}
+.site-welcome span {
+  position: relative;
+  display: block;
+  width: fit-content;
+  max-width: calc(100% - .5rem);
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .site-welcome span {
+    animation: site-welcome-drift 20s ease-in-out infinite alternate;
+  }
+  .site-welcome:hover span,
+  .site-welcome:focus span { animation-play-state: paused; }
+}
+@keyframes site-welcome-drift {
+  from { left: 0; transform: translateX(0); }
+  to { left: 100%; transform: translateX(-100%); }
 }
 .hero.home-frame {
   margin-block-start: 0;
