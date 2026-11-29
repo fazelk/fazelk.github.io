@@ -16,7 +16,7 @@ related:
 <div id="publication-browser">
   <form class="publication-filters" role="search" aria-label="Filter bibliography" hidden>
     <label class="publication-search">Search publications
-      <input name="query" type="search" placeholder="Title, author, keyword, or topic">
+      <input name="query" type="search" placeholder="Title, author, or keyword">
     </label>
     <label class="publication-category">Research category
       <select name="research">
@@ -39,6 +39,13 @@ related:
         {% if abstracts.size > 0 or posters.size > 0 %}<option value="Posters &amp; Abstracts">Posters &amp; Abstracts</option>{% endif %}
       </select>
     </label>
+    <label>Group by
+      <select name="grouping">
+        <option value="year">Year</option>
+        <option value="research">Research Category</option>
+        <option value="type">Publication Type</option>
+      </select>
+    </label>
     <button type="reset">Clear filters</button>
   </form>
   {% include recent-publications.html %}
@@ -59,7 +66,7 @@ related:
   </div>
 </div>
 
-<script src="{{ '/assets/publication-filters.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/publication-filters.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
 <span id="publication-indexes-and-citation-metrics"></span>
 

@@ -15,20 +15,20 @@ related:
 
 The current portfolio includes active and developing AI tutoring projects and documented graduate research.
 
-<ul class="entry-list">
+<ul class="entry-list project-list">
 {% for project in site.data.projects %}
   {% if project.current %}
-    {% include project-row.html project=project detail=project.detail %}
+    {% include project-row.html project=project detail=project.detail visual=project.visual %}
   {% endif %}
 {% endfor %}
 </ul>
 
 ## Previous Research Projects
 
-<ul class="entry-list">
+<ul class="entry-list project-list project-list-previous">
 {% for project in site.data.projects %}
   {% unless project.current %}
-    {% include project-row.html project=project %}
+    {% include project-row.html project=project visual=project.visual %}
   {% endunless %}
 {% endfor %}
 </ul>

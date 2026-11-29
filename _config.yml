@@ -6,7 +6,7 @@ url: "https://fazelk.github.io"
 baseurl: ""
 site_theme: default
 include: [_pages]
-exclude: [Gemfile, Gemfile.lock, README.md, LICENSE, docs, vendor, .obsidian, .github]
+exclude: [Gemfile, Gemfile.lock, README.md, LICENSE, docs, vendor, .obsidian, .github, Git-docs, deploy.sh]
 defaults:
   - scope:
       path: ""

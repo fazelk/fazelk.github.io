@@ -1,13 +1,15 @@
 {% assign cv = site.pages | where: 'url', '/cv/' | first %}
-<div class="home-academic-profile">
+<div class="home-academic-profile home-frame">
   <section aria-labelledby="home-education">
     <h2 id="home-education">Education &amp; Academic Background</h2>
     <ul>
       {% for degree in page.profile_education %}
       <li>
-        <strong>{{ degree.title | escape }}</strong>
-        <span>{{ degree.institution | escape }}</span>
-        <time datetime="{{ degree.year }}">{{ degree.year }}</time>
+        <time class="home-academic-date" datetime="{{ degree.year }}">{{ degree.year }}</time>
+        <div>
+          <strong>{{ degree.title | escape }}</strong>
+          <span class="home-academic-institution">{{ degree.institution | escape }}</span>
+        </div>
       </li>
       {% endfor %}
     </ul>
@@ -17,9 +19,11 @@
     <ul>
       {% for appointment in cv.appointments %}
       <li>
-        <strong>{{ appointment.role | escape }}</strong>
-        <span>{{ appointment.institution | escape }}</span>
-        <span class="appointment-date">{{ appointment.period | escape }}</span>
+        <span class="home-academic-date">{{ appointment.period | escape }}</span>
+        <div>
+          <strong>{{ appointment.role | escape }}</strong>
+          <span class="home-academic-institution">{{ appointment.institution | escape }}</span>
+        </div>
       </li>
       {% endfor %}
     </ul>

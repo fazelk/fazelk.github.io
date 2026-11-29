@@ -85,3 +85,15 @@ The desktop header and workspace use the same sidebar width. The navigation star
 ## Stage B2 individual page previews
 
 Stage B2 uses the existing academic layout and adds page-scoped styles through `academic_page: true` in front matter. Entries, related links, and project-detail sections use reusable includes. Publication filters operate on the existing bibliography rendered by Jekyll, so all records remain readable without JavaScript. Preview routes are directly reviewable. The shared navigation is maintained in `_data/navigation.yml`.
+
+## Our Development Roadmap
+
+| Stage | Status |
+| --- | --- |
+| 1.2 — Research page visual integration | Complete. All five approved research illustrations are integrated. |
+| 2 — Homepage refinement | Complete. Education and appointments share a left-aligned date column. |
+| 2.1 — Recent Highlights refinement | Complete. The two lower frames align and use matching rose-gray headings. |
+| 2.2 — Academic introduction | Complete. The homepage uses the approved two-tone academic introduction. |
+| 3 — Projects page visual refinement | Complete. The approved Codify and Mathside visuals are optimized inline images. |
+
+GitHub Pages deployment from `master` is pending verification.

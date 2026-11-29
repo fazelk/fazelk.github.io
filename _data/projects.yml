@@ -5,6 +5,11 @@
   detail: /projects/codify/
   summary: Codify uses Socratic dialogue to guide programming practice. The fellowship project studies how the tutor can adapt explanations and feedback to individual learners and how that support can be evaluated.
   objective: The 2026 conference paper credits Allan Ilyasov, Giulio Bardelli, Sebastian Torres, and Fazel Keshtkar.
+  visual:
+    src: /assets/images/projects/codify-java-feedback.webp
+    width: 640
+    height: 241
+    alt: A Java array declaration uses square brackets around three ages. Codify’s feedback highlights curly braces and shows the corrected code.
   links:
     - {title: Codify AI Tutor website, url: 'https://codifyai.org/'}
     - {title: Conference paper, url: 'https://doi.org/10.32473/flairs.39.1.141554'}
@@ -14,6 +19,11 @@
   current: true
   tutoring: true
   summary: A mathematics tutoring project focused on guiding learners through problem solving. The research explores how a tutor can adapt instructional support and choose hints that help learners reason through each step.
+  visual:
+    src: /assets/images/projects/mathside-learning-workspace.webp
+    width: 640
+    height: 317
+    alt: The Mathside tutor asks for the limit of 2x + 1 as x approaches 4, offers a direct-substitution hint, and shows the student’s calculation 2(4) + 1 = 9.
 - title: Conversational Data Analytics Assistant
   status: Graduate thesis research
   current: true
@@ -40,6 +50,16 @@
 - title: Clinician burnout surveillance
   status: Published research
   summary: This collaboration explored how computational analysis of clinical narratives could identify indicators associated with clinician burnout. The conference paper credits Fazel Keshtkar, Alyssa Meczkowska, Neeam Shahriar Hayder, and Syed Ahmad Chan Bukhari.
+  visual:
+    src: /assets/images/projects/clinician-burnout-pipeline.webp
+    width: 704
+    height: 395
+    alt: A flowchart traces discharge summaries through preprocessing, feature extraction, provider aggregation, and model training and evaluation.
+    caption: Narrative-based detection pipeline.
+    credit: Bukhari, Keshtkar, and Meczkowska, Figure 1 (2025)
+    credit_url: https://arxiv.org/html/2509.04497v1#S3.F1
+    license: CC BY 4.0 (resized)
+    license_url: https://creativecommons.org/licenses/by/4.0/
   links:
     - {title: Conference paper, url: 'https://doi.org/10.32473/flairs.39.1.141553'}
     - {title: Preprint, url: 'https://arxiv.org/abs/2509.04497'}
