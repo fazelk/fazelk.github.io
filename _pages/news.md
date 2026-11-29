@@ -25,7 +25,7 @@ related:
 {% for item in site.data.news %}
   {% assign year = item.date | split: ' ' | last %}
   {% if year == latest_year %}
-    {% assign title = page.headlines[item.date] | default: item.source %}
+    {% assign title = item.highlight | default: page.headlines[item.date] | default: item.source %}
     {% include dated-entry.html date=item.date title=title text=item.text url=item.url source=item.source %}
   {% endif %}
 {% endfor %}
@@ -44,7 +44,7 @@ related:
       <ul class="entry-list dated-list">
       {% assign current_year = year %}
     {% endif %}
-    {% assign title = page.headlines[item.date] | default: item.source %}
+    {% assign title = item.highlight | default: page.headlines[item.date] | default: item.source %}
     {% include dated-entry.html date=item.date title=title text=item.text url=item.url source=item.source %}
   {% endunless %}
 {% endfor %}

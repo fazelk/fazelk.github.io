@@ -1,36 +1,45 @@
 - title: Codify AI and adaptive AI tutoring
   status: Active
-  summary: A Socratic programming tutor that offers guided explanations and practice. The AI Faculty Fellowship extends Codify to study how tutoring adapts to different learners and how to evaluate its educational effectiveness.
+  current: true
+  tutoring: true
+  detail: /projects/codify/
+  summary: Codify uses Socratic dialogue to guide programming practice. The fellowship project studies how the tutor can adapt explanations and feedback to individual learners and how that support can be evaluated.
+  objective: The 2026 conference paper credits Allan Ilyasov, Giulio Bardelli, Sebastian Torres, and Fazel Keshtkar.
   links:
-    - title: Codify
-      url: https://codifyai.org/
-    - title: Conference paper
-      url: https://doi.org/10.32473/flairs.39.1.141554
-    - title: Fellowship announcement
-      url: https://www.stjohns.edu/news-media/news/2026-11-18/st-johns-names-three-inaugural-ai-faculty-fellows
+    - {title: Codify AI Tutor website, url: 'https://codifyai.org/'}
+    - {title: Conference paper, url: 'https://doi.org/10.32473/flairs.39.1.141554'}
+    - {title: Fellowship announcement, url: 'https://www.stjohns.edu/news-media/news/2026-11-18/st-johns-names-three-inaugural-ai-faculty-fellows'}
+- title: Mathside AI
+  status: In development
+  current: true
+  tutoring: true
+  summary: A mathematics tutoring project focused on guiding learners through problem solving. The research explores how a tutor can adapt instructional support and choose hints that help learners reason through each step.
+- title: Conversational Data Analytics Assistant
+  status: Graduate thesis research
+  current: true
+  summary: Besjana Kukaj’s documented thesis work investigates the design and evaluation of a conversational data analytics assistant based on a multi-agent large language model system.
+  links:
+    - {title: Thesis research listing, url: '/people/#masters-thesis-students'}
 - title: AutoMentor
   status: Earlier research
-  summary: At the University of Memphis, I led development of the natural language processing and generation component for AutoMentor, an automated mentor for a collaborative educational game. I also worked on question generation for an epistemic educational game.
+  summary: AutoMentor provided automated mentoring for a collaborative educational game. At the University of Memphis, Dr. Keshtkar led development of the project’s natural language processing and generation component and also worked on question generation for an epistemic educational game.
   links:
-    - title: Faculty biography
-      url: https://www.stjohns.edu/academics/faculty/fazel-keshtkar
-    - title: AutoMentor paper
-      url: https://doi.org/10.1007/978-3-642-39112-5_154
+    - {title: Faculty biography, url: 'https://www.stjohns.edu/academics/faculty/fazel-keshtkar'}
+    - {title: AutoMentor paper, url: 'https://doi.org/10.1007/978-3-642-39112-5_154'}
 - title: Robot dialogue in healthcare
   status: Earlier research
-  summary: This project explored multimodal dialogue with a social robot in a healthcare context. The NLP Group lists undergraduate researcher Neelesh Rastogi as a contributor.
+  summary: This project investigated multimodal dialogue with the Pepper social robot in a healthcare context. The workshop paper presents a framework informed by cognitive behavioral therapy and credits Neelesh Rastogi, Fazel Keshtkar, and Md Suruz Miah.
   links:
-    - title: ACM workshop paper
-      url: https://doi.org/10.1145/3279963.3279968
+    - {title: ACM workshop paper, url: 'https://doi.org/10.1145/3279963.3279968'}
 - title: Public-health signals in social media
   status: Earlier research
-  summary: This work examined whether language patterns in public posts could help researchers identify potential outbreak signals. The NLP Group lists Neelesh Rastogi as a contributor to the project.
+  summary: Neelesh Rastogi and Fazel Keshtkar studied how BERT and semantic patterns could help characterize potential disease-outbreak signals in social media posts.
   links:
-    - title: NLP Group project archive
-      url: https://sites.google.com/view/fazel/nlp-group-research
+    - {title: Conference paper, url: 'https://doi.org/10.5220/0009375900002513'}
+    - {title: NLP Group project archive, url: 'https://sites.google.com/view/fazel/nlp-group-research'}
 - title: Clinician burnout surveillance
   status: Published research
-  summary: A collaboration on computational analysis of clinical narratives for studying indicators associated with clinician burnout.
+  summary: This collaboration explored how computational analysis of clinical narratives could identify indicators associated with clinician burnout. The conference paper credits Fazel Keshtkar, Alyssa Meczkowska, Neeam Shahriar Hayder, and Syed Ahmad Chan Bukhari.
   links:
-    - title: Preprint
-      url: https://arxiv.org/abs/2509.04497
+    - {title: Conference paper, url: 'https://doi.org/10.32473/flairs.39.1.141553'}
+    - {title: Preprint, url: 'https://arxiv.org/abs/2509.04497'}

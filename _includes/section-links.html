@@ -1,9 +1,9 @@
 <ul>
   {% for item in site.data.navigation.sections %}
-    {% if item.url %}
-    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
+    {% if item.anchor %}
+    <li><a data-profile-section href="{{ item.url | relative_url }}#{{ item.anchor }}">{{ item.title | escape }}</a></li>
     {% else %}
-    <li><a data-profile-section href="{{ '/' | relative_url }}#{{ item.anchor }}">{{ item.title | escape }}</a></li>
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a></li>
     {% endif %}
   {% endfor %}
 </ul>

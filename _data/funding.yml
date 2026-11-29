@@ -1,14 +1,30 @@
 - title: Inaugural AI Faculty Fellowship
+  award_title: AI Faculty Fellowship Award
+  amount: "$15,000"
+  category: fellowship
+  cv_date: "2026"
+  project_title: 'AI Tutor: Ethical and Adaptive Generative AI for Equitable Learning and Workforce Readiness'
+  award_date: Announced November 18, 2026 · through May 31, 2027
+  source_label: University announcement
   sponsor: St. John’s University
   period: November 2026–May 2027
   detail: Faculty fellow. The project studies ethical and adaptive generative AI tutoring for equitable learning and workforce readiness.
   url: https://www.stjohns.edu/news-media/news/2026-11-18/st-johns-names-three-inaugural-ai-faculty-fellows
 - title: NSF I-Corps award 2523923
+  category: grant
+  cv_date: "2025"
+  amount: "$50,000"
+  project_title: 'I-Corps: Translation Potential of an Artificial Intelligence (AI)-Driven Tutoring System Tailored for Coding and Programming Education'
+  source_label: NSF award record 2523923
   sponsor: National Science Foundation
   period: May 15, 2025–April 30, 2027
   detail: Principal investigator. The $50,000 award supports assessment of the translation potential of an AI tutoring system for coding and programming education.
   url: https://api.nsf.gov/services/v1/awards/2523923.json
 - title: Human–robot interaction research grant
+  category: grant
+  amount: "$20,000"
+  project_title: "Human-robot Interaction: Comparing User’s Perception to Alexa and Pepper- The Humanoid Robot"
+  source_label: St. John’s research highlights
   sponsor: Boehringer Ingelheim Corporation
   detail: St. John’s reports a $20,000 award supporting work with Christoforos Christoforou on how users perceive Alexa and the Pepper humanoid robot.
   url: https://www.stjohns.edu/sites/default/files/2020-10/Acadmics_CCPS_Highlights.pdf

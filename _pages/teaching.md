@@ -5,7 +5,7 @@ academic_page: true
 intro: Graduate and undergraduate computer science teaching, course history, and educational innovation.
 related:
   - {title: Academic Resources, url: /resources/}
-  - {title: Students & Mentoring, url: '/#students-and-mentoring'}
+  - {title: Students & Mentoring, url: '/people/#students-and-mentoring'}
 ---
 
 ## Teaching Overview

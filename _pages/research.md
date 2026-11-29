@@ -24,7 +24,7 @@ related:
 
   <h3 class="research-area-label">Research Highlights</h3>
   <ul class="research-highlights">
-    <li>AI Tutors &amp; Intelligent Tutoring Systems</li>
+    <li><a href="{{ '/research/ai-tutors/' | relative_url }}">AI Tutors &amp; Intelligent Tutoring Systems</a></li>
     <li>Pedagogical Intelligence</li>
     <li>Adaptive &amp; Personalized Learning</li>
     <li>Learner Modeling</li>
@@ -35,7 +35,7 @@ related:
   <h3 class="research-area-label">Featured Research Projects</h3>
   <ul class="entry-links">
     <li><a href="{{ '/projects/codify/' | relative_url }}">Codify AI Tutor</a></li>
-    <li>Mathside AI</li>
+    <li><a href="{{ '/research/ai-tutors/' | relative_url }}#mathside-ai">Mathside AI</a></li>
   </ul>
 
   <details class="research-details">

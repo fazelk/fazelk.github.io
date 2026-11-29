@@ -6,7 +6,6 @@ intro: Conference organization, editorial and peer-review work, academic evaluat
 related:
   - {title: Academic Leadership, url: /academic-leadership/}
   - {title: CV, url: /cv/}
-  - {title: Talks and workshops, url: '/#talks-and-workshops'}
   - {title: Legacy service record, url: 'https://sites.google.com/view/fazel/service'}
 ---
 
@@ -31,6 +30,13 @@ Graduate program direction at St. John’s University and an AI Faculty Fellowsh
   {% include service-row.html entry=entry %}
 {% endfor %}
 </ul>
+
+## Talks and Workshops
+
+- **April 2025** — Demonstrated the AI Tutor at the [St. John’s Teaching Café](https://www.stjohns.edu/academics/schools/college-professional-studies/signature-series/teaching-cafe).
+- **December 2024** — Co-presented a Teaching Café workshop on using AI to prepare course slides.
+- **December 2021** — Presented [Speech Act Classification in Intelligent Tutoring Systems](https://www.uwindsor.ca/science/computerscience/100765/school-computer-science-colloquium-presentation-dr-fazel-keshtkarspeech-act-classification) at the University of Windsor’s computer science colloquium.
+- **July 2019** — Spoke at the VOICE Summit in New Jersey, as recorded in the [legacy service archive](https://sites.google.com/view/fazel/service).
 
 ## Accreditation & Academic Evaluation
 

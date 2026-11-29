@@ -11,7 +11,7 @@ people:
         photo: /assets/images/fazel-keshtkar.jpeg
         role: Professor of Computer Science and AI Faculty Fellow, St. John’s University
         links:
-          - {title: Academic biography, url: '/#about'}
+          - {title: Academic biography, url: '/biography-contact/#about'}
   - heading: Current Graduate Students
     note: The original People page listed Even Cortez as a current student. Current enrollment and project details are pending confirmation. Graduate thesis entries appear in the thesis section below.
     members:
@@ -81,7 +81,6 @@ people:
 related:
   - {title: NLP Group & Research, url: /nlp-group-research/}
   - {title: Research Projects, url: /projects/}
-  - {title: Mentoring and research inquiries, url: '/#students-and-mentoring'}
   - {title: Original People archive, url: 'https://sites.google.com/view/fazel/people'}
 ---
 
@@ -99,4 +98,11 @@ related:
 {% endif %}
 
 {% endfor %}
+## Students & Mentoring
+{: #students-and-mentoring}
+
+Prospective students, postdoctoral researchers, and visiting scholars can [contact Dr. Keshtkar]({{ '/biography-contact/' | relative_url }}#contact) with a CV, a brief description of their research interests and programming experience, and the project or research area they would like to pursue. Funding is competitive and subject to availability.
+
+See the [Codify project]({{ '/projects/codify/' | relative_url }}) for programming tutor research by members of the group.
+
 {% include related-pages.html %}

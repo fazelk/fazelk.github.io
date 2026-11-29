@@ -20,7 +20,7 @@ The Natural Language Processing (NLP) Group studies how computational systems un
 
 ## Current Research Projects
 
-[Codify AI and adaptive tutoring]({{ '/projects/codify/' | relative_url }}) studies how a Socratic tutor can adapt its guidance to programming learners and how that support can be evaluated. The work builds on the group’s research in intelligent tutoring and language-based feedback.
+[Codify AI and adaptive tutoring]({{ '/projects/codify/' | relative_url }}) studies how a Socratic tutor can adapt its guidance to programming learners and how that support can be evaluated. The work builds on the group’s research in intelligent tutoring and language-based feedback. [AI Tutors & Intelligent Tutoring Systems]({{ '/research/ai-tutors/' | relative_url }}).
 
 ## Completed and Previous Research Projects
 
@@ -32,7 +32,7 @@ The Natural Language Processing (NLP) Group studies how computational systems un
 
 ## Research Team and Collaborators
 
-Dr. Fazel Keshtkar leads the group. Neelesh Rastogi contributed as an undergraduate to the two historical projects on healthcare robot dialogue and social-media outbreak signals. See [People]({{ '/people/' | relative_url }}) for documented student research, alumni, and faculty collaborations, or [mentoring and research inquiries]({{ '/' | relative_url }}#students-and-mentoring) for guidance on getting involved.
+Dr. Fazel Keshtkar leads the group. Neelesh Rastogi contributed as an undergraduate to the two historical projects on healthcare robot dialogue and social-media outbreak signals. See [People]({{ '/people/' | relative_url }}) for documented student research, alumni, and faculty collaborations, or [mentoring and research inquiries]({{ '/people/' | relative_url }}#students-and-mentoring) for guidance on getting involved.
 
 {% include recent-publications.html limit=3 topic="nlp" title="Related Publications" %}
 

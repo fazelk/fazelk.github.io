@@ -13,20 +13,27 @@ main:
     url: /cv/
 sections:
   - title: About
+    url: /biography-contact/
     anchor: about
   - title: Research Areas
-    anchor: research-areas
+    url: /research/
+  - title: Grants & Awards
+    url: /grants-awards/
+  - title: AI Tutors & ITS
+    url: /research/ai-tutors/
   - title: NLP Group & Research
     url: /nlp-group-research/
   - title: People
     url: /people/
   - title: Academic Leadership
-    anchor: academic-leadership
+    url: /academic-leadership/
   - title: Students & Mentoring
+    url: /people/
     anchor: students-and-mentoring
   - title: Professional Service
-    anchor: professional-service
+    url: /service/
   - title: News
-    anchor: news
+    url: /news/
   - title: Contact
+    url: /biography-contact/
     anchor: contact

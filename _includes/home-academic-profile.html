@@ -1,0 +1,28 @@
+{% assign cv = site.pages | where: 'url', '/cv/' | first %}
+<div class="home-academic-profile">
+  <section aria-labelledby="home-education">
+    <h2 id="home-education">Education &amp; Academic Background</h2>
+    <ul>
+      {% for degree in page.profile_education %}
+      <li>
+        <strong>{{ degree.title | escape }}</strong>
+        <span>{{ degree.institution | escape }}</span>
+        <time datetime="{{ degree.year }}">{{ degree.year }}</time>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  <section aria-labelledby="home-appointments">
+    <h2 id="home-appointments">Academic Appointments &amp; Professional Experience</h2>
+    <ul>
+      {% for appointment in cv.appointments %}
+      <li>
+        <strong>{{ appointment.role | escape }}</strong>
+        <span>{{ appointment.institution | escape }}</span>
+        <span class="appointment-date">{{ appointment.period | escape }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  <p><a href="{{ cv.url | relative_url }}">View Full Curriculum Vitae</a></p>
+</div>

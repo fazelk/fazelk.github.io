@@ -1,7 +1,12 @@
 - category: Conferences
   entries:
+    - id: aimlsystems-2026
+      role: Technical Program Committee Co-Chair — AIMLSystems 2026
+      period: October 6–9, 2026 · Lecco, Italy
+      detail: Sixth International Conference on AI ML Systems.
+      url: https://www.aimlsystems.org/2026/organizing-committee-2/
     - role: Applied Natural Language Processing special track
-      detail: Organizer and co-chair at multiple FLAIRS meetings. I chaired ANLP sessions at FLAIRS-39 in 2026.
+      detail: Organizer and co-chair at multiple FLAIRS meetings. Dr. Keshtkar chaired ANLP sessions at FLAIRS-39 in 2026.
       url: https://easychair.org/smart-program/FLAIRS-39/
     - role: FLAIRS conference organization
       detail: Program co-chair for FLAIRS-35 (2022) and FLAIRS-34 (2021), and special track and tutorial coordinator for FLAIRS-33 (2020).
@@ -9,10 +14,10 @@
 - category: Editorial and reviewing
   entries:
     - role: ACM Digital Government Research and Practice
-      detail: ACM identified me as Information Director at the journal’s launch.
+      detail: ACM identified Dr. Keshtkar as Information Director at the journal’s launch.
       url: https://www.acm.org/binaries/content/assets/press-releases/2020/february/dgov-launches.pdf
     - role: Program committees and peer review
-      detail: My university profile records committee and reviewing work in NLP and educational AI, including ACL, NAACL, EACL, Canadian AI, ITS, AIED, and EDM.
+      detail: The university faculty profile records committee and reviewing work in NLP and educational AI, including ACL, NAACL, EACL, Canadian AI, ITS, AIED, and EDM.
       url: https://www.stjohns.edu/academics/faculty/fazel-keshtkar
 - category: Accreditation and university service
   entries:

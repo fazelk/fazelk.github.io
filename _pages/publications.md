@@ -4,6 +4,7 @@ permalink: /publications/
 academic_page: true
 intro: Recent publications and the complete bibliography, with author lists, venues, and source links.
 related:
+  - {title: AI Tutors & Intelligent Tutoring Systems, url: /research/ai-tutors/}
   - {title: Research areas, url: /research/}
   - {title: Research projects, url: /projects/}
 ---
@@ -14,10 +15,10 @@ related:
 {% assign posters = site.data.publications | where: 'status', 'Poster abstract' %}
 <div id="publication-browser">
   <form class="publication-filters" role="search" aria-label="Filter bibliography" hidden>
-    <label class="publication-search">Title, author, keyword, or research topic
-      <input name="query" type="search">
+    <label class="publication-search">Search publications
+      <input name="query" type="search" placeholder="Title, author, keyword, or topic">
     </label>
-    <label>Research category
+    <label class="publication-category">Research category
       <select name="research">
         <option value="">All research categories</option>
         {% for topic in site.data.publication_topics.categories %}
@@ -36,13 +37,6 @@ related:
         <option value="">All types</option>
         {% for type in types %}<option value="{{ type | escape }}">{{ type | escape }}</option>{% endfor %}
         {% if abstracts.size > 0 or posters.size > 0 %}<option value="Posters &amp; Abstracts">Posters &amp; Abstracts</option>{% endif %}
-      </select>
-    </label>
-    <label class="publication-grouping">Group by
-      <select name="grouping">
-        <option value="year">Year</option>
-        <option value="research">Research Category</option>
-        <option value="type">Publication Type</option>
       </select>
     </label>
     <button type="reset">Clear filters</button>

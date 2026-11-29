@@ -2,37 +2,36 @@
 title: Projects
 permalink: /projects/
 academic_page: true
-intro: Research projects in intelligent tutoring, language technologies, and human–computer interaction.
+editorial_sections: true
+intro: Research projects in intelligent tutoring, generative AI, language technologies, and human–AI interaction.
 related:
+  - {title: AI Tutors & Intelligent Tutoring Systems, url: /research/ai-tutors/}
   - {title: Research areas, url: /research/}
   - {title: NLP Group & Research, url: /nlp-group-research/}
-  - {title: Grants and awards, url: '/#grants-and-awards'}
+  - {title: Grants and awards, url: /grants-awards/}
 ---
 
 ## Current Research Projects
 
+The current portfolio includes active and developing AI tutoring projects and documented graduate research.
+
 <ul class="entry-list">
-{% assign current = site.data.projects | where: 'status', 'Active' %}
-{% for project in current %}
-  {% if project.title == 'Codify AI and adaptive AI tutoring' %}
-    {% include project-row.html project=project detail='/projects/codify/' %}
-  {% else %}
-    {% include project-row.html project=project %}
+{% for project in site.data.projects %}
+  {% if project.current %}
+    {% include project-row.html project=project detail=project.detail %}
   {% endif %}
 {% endfor %}
 </ul>
 
-## Completed and Previous Research Projects
+## Previous Research Projects
 
 <ul class="entry-list">
 {% for project in site.data.projects %}
-  {% unless project.status == 'Active' %}
+  {% unless project.current %}
     {% include project-row.html project=project %}
   {% endunless %}
 {% endfor %}
 </ul>
-
-## Project Archive
 
 [Historical NLP Group projects and publications](https://sites.google.com/view/fazel/nlp-group-research)
 

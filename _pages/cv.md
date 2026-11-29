@@ -7,7 +7,6 @@ appointments:
   - institution: St. John’s University
     period: 2026–present
     role: Professor
-    notes: Previously tenured Associate Professor, 2020–2026, and Assistant Professor, 2016–2020.
     current: true
   - institution: University of Ottawa
     period: 2023–present
@@ -15,6 +14,12 @@ appointments:
     url: https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory
     source: University directory
     current: true
+  - institution: St. John’s University
+    period: 2020–2026
+    role: Tenured Associate Professor
+  - institution: St. John’s University
+    period: 2016–2020
+    role: Assistant Professor
   - institution: Southeast Missouri State University
     period: 2013–2016
     role: Assistant Professor
@@ -37,8 +42,44 @@ related:
 ## Education
 
 <ul class="entry-list dated-list">
-  {% include dated-entry.html date='2011' title='Ph.D. in Computer Science' meta='University of Ottawa' text='Advisor: Diana Inkpen.' url='https://doi.org/10.20381/ruor-4713' source='Dissertation' %}
-  {% include dated-entry.html date='2007' title='M.Sc. in Computer Science' meta='University of Ottawa' text='Advisor: Wail Gueaieb.' %}
+  <li>
+    <time class="entry-meta" datetime="2011">2011</time>
+    <div>
+      <h3>Ph.D. in Computer Science</h3>
+      <p class="entry-meta">University of Ottawa</p>
+      <p><strong>Dissertation</strong><br>
+        <a href="https://ruor.uottawa.ca/items/abbb8b22-e1d0-4abf-ad18-c60f53e1cb66" target="_blank" rel="noopener" aria-label="A Computational Approach to the Analysis and Generation of Emotion in Text (opens in a new tab)"><cite>A Computational Approach to the Analysis and Generation of Emotion in Text</cite></a>
+      </p>
+      <p><strong>Advisor</strong> Dr. Diana Inkpen<br>
+        <small><a href="https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/diana-inkpen" target="_blank" rel="noopener" aria-label="Diana Inkpen, University of Ottawa faculty profile (opens in a new tab)">University of Ottawa faculty profile</a></small>
+      </p>
+    </div>
+  </li>
+  <li>
+    <time class="entry-meta" datetime="2007">2007</time>
+    <div>
+      <h3>M.Sc. in Computer Science</h3>
+      <p class="entry-meta">University of Ottawa</p>
+      <p><strong>Advisor</strong> Dr. Wail Gueaieb<br>
+        <small><a href="https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/wail-gueaieb" target="_blank" rel="noopener" aria-label="Wail Gueaieb, University of Ottawa faculty profile (opens in a new tab)">University of Ottawa faculty profile</a></small>
+      </p>
+    </div>
+  </li>
+</ul>
+
+### Postdoctoral Research Mentorship
+
+<ul class="entry-list dated-list">
+  <li>
+    <span class="entry-meta">2011–2013</span>
+    <div>
+      <h3>Institute for Intelligent Systems</h3>
+      <p class="entry-meta">University of Memphis</p>
+      <p><strong>Research mentor</strong> Dr. Art Graesser<br>
+        <small><a href="https://www.memphis.edu/psychology/people/faculty/graesser.php" target="_blank" rel="noopener" aria-label="Art Graesser, University of Memphis faculty profile (opens in a new tab)">University of Memphis faculty profile</a></small>
+      </p>
+    </div>
+  </li>
 </ul>
 
 ## Research Interests
@@ -58,15 +99,33 @@ related:
 [Recent publications and complete bibliography]({{ '/publications/' | relative_url }})
 
 ## Grants & Awards
+{: #grants--awards}
 
-[Grants, Awards & Recognition]({{ '/grants-awards/' | relative_url }})
+{% for item in site.data.funding limit: 5 -%}
+- **{{ item.award_title | default: item.title }}** <span class="entry-meta">· {{ item.sponsor }}{% if item.cv_date %} · {{ item.cv_date }}{% endif %}{% if item.amount %} · {{ item.amount }}{% endif %}</span>
+{% endfor %}
+
+[View All Grants & Awards]({{ '/grants-awards/' | relative_url }})
 
 ## Professional Service
 
-[Professional service]({{ '/service/' | relative_url }}) · [Invited talks and workshops]({{ '/' | relative_url }}#talks-and-workshops)
+{% assign conferences = site.data.service | where: 'category', 'Conferences' | first %}
+{% assign aimlsystems = conferences.entries | where: 'id', 'aimlsystems-2026' | first %}
+- **[{{ aimlsystems.role }}]({{ aimlsystems.url }})** <span class="entry-meta">· {{ aimlsystems.period }}</span>
+- **Applied Natural Language Processing session chair** <span class="entry-meta">· FLAIRS-39 · May 2026</span>
+- **Faculty Development Committee member** <span class="entry-meta">· St. John’s Teaching Café · December 2024</span>
+- **Program co-chair and Applied Natural Language Processing track organizer** <span class="entry-meta">· FLAIRS-35 · 2022</span>
+
+[Professional Service]({{ '/service/' | relative_url }}) · [Invited Talks & Workshops]({{ '/service/' | relative_url }}#talks-and-workshops)
 
 ## Teaching & Mentoring
 
-[Courses and educational innovation]({{ '/teaching/' | relative_url }}) · [People and research mentoring]({{ '/people/' | relative_url }})
+- **Graduate thesis supervision** <span class="entry-meta">· St. John’s University · Programming tutor evaluation and multi-agent conversational analytics</span>
+- **AI tutoring demonstration** <span class="entry-meta">· St. John’s Teaching Café · April 2025</span>
+- **Workshop on AI tools for course slides** <span class="entry-meta">· St. John’s Teaching Café · December 2024</span>
+- **Machine Learning (graduate)** <span class="entry-meta">· St. John’s University · Spring 2020</span>
+- **Advanced Data Structures and Algorithms (undergraduate)** <span class="entry-meta">· St. John’s University · Spring 2020</span>
+
+[Teaching]({{ '/teaching/' | relative_url }}) · [People & Research Mentoring]({{ '/people/' | relative_url }})
 
 {% include related-pages.html %}

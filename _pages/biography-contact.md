@@ -9,11 +9,13 @@ related:
   - {title: Professional Service, url: /service/}
 ---
 
+<span id="about"></span>
+
 ## Academic Biography
 
-I am a Professor in the Division of Computer Science, Mathematics, and Science at St. John’s University. I earned my M.Sc. and Ph.D. in computer science at the University of Ottawa and worked with Art Graesser on intelligent tutoring systems at the University of Memphis. Before joining St. John’s, I taught computer science at Southeast Missouri State University. I also hold an adjunct appointment in the University of Ottawa’s School of Electrical Engineering and Computer Science. [Academic appointments and education]({{ '/cv/' | relative_url }})
+Dr. Fazel Keshtkar is a Professor of Computer Science at St. John’s University, where he teaches and conducts research in artificial intelligence and machine learning. He earned his M.Sc. and Ph.D. in computer science at the University of Ottawa, where he also holds an adjunct appointment in the School of Electrical Engineering and Computer Science. Before joining St. John’s, he studied intelligent tutoring systems with Art Graesser at the University of Memphis and taught computer science at Southeast Missouri State University. [Academic appointments and education]({{ '/cv/' | relative_url }})
 
-My research lies at the intersection of artificial intelligence, natural language processing, machine learning, and human-centered computing. My research has focused on sentiment analysis, emotion recognition, personality trait modeling, and computational analysis of human behavior. My current work extends these foundations to generative AI, large language models, intelligent tutoring systems, personalized AI agents, and affective computing, with an emphasis on developing adaptive, responsible, and human-centered AI systems.
+Dr. Keshtkar’s research connects artificial intelligence, natural language processing, machine learning, and human-centered computing. His work has examined sentiment, emotion, personality traits, and human behavior in text and dialogue. Those foundations inform his research on large language models, generative AI, intelligent tutoring systems, personalized AI agents, and affective computing, with an emphasis on adaptive and responsible AI systems. [Research areas]({{ '/research/' | relative_url }})
 
 ## Contact
 
