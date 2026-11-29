@@ -95,5 +95,6 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 2.1 — Recent Highlights refinement | Complete. The two lower frames align and use matching rose-gray headings. |
 | 2.2 — Academic introduction | Complete. The homepage uses the approved two-tone academic introduction. |
 | 3 — Projects page visual refinement | Complete. The approved Codify and Mathside visuals are optimized inline images. |
+| 3.1 — Page consistency and academic typography | Implemented locally. Internal pages share a two-tone header and typography, Publications filters use the approved palette, and the homepage and sidebar names use serif small caps. Visual approval is pending before Stage 4. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).

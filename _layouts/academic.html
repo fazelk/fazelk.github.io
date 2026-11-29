@@ -72,24 +72,7 @@
           </header>
           {% include home-academic-profile.html %}
         {% else %}
-          <header class="page-heading">
-            <a class="page-back" href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> <span class="page-back-label">Back to Home</span></a>
-            {% if page.breadcrumb_parent.url and page.breadcrumb_parent.title %}
-              <nav class="breadcrumbs" aria-label="Breadcrumb">
-                <ol>
-                  <li><a href="{{ '/' | relative_url }}">Home</a></li>
-                  <li><a href="{{ page.breadcrumb_parent.url | relative_url }}">{{ page.breadcrumb_parent.title | escape }}</a></li>
-                  <li aria-current="page">{{ page.title | escape }}</li>
-                </ol>
-              </nav>
-            {% endif %}
-            {% if page.research_editorial %}<p class="research-kicker">{{ page.research_editorial.kicker | escape }}</p>
-            {% endif %}<h1>{{ page.title | escape }}</h1>{% if page.research_editorial %}
-            <p class="research-subtitle">{{ page.research_editorial.subtitle | escape }}</p>{% endif %}
-            {% if page.intro %}
-              <p class="page-intro">{{ page.intro | escape }}</p>
-            {% endif %}
-          </header>
+          {% include page-header.html %}
         {% endif %}
         <div class="prose">{{ content }}</div>
         <footer class="site-footer">{{ site.title | escape }} · <a href="https://www.stjohns.edu/academics/faculty/fazel-keshtkar">St. John’s University</a></footer>
