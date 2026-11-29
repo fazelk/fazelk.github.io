@@ -101,9 +101,8 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 5 — NLP Group & Research | Implemented locally. The page traces the group’s NLP foundations and current directions, with documented projects, collaborations, and related publications. Visual approval is pending before Stage 6. |
 | 5.1 — Unified academic section frames | Implemented locally. Internal pages use shared ivory frames for major sections with rose-gray heading bands. Visual approval is pending before Stage 6. |
 | 7 — Teaching | Implemented locally. The course history follows the original teaching archive, with verified course descriptions, documented teaching innovation, and resources in separate frames. |
-| 8 — Remaining academic pages | Implemented locally and awaiting approval. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
+| 8 — Remaining academic pages | Included in the Stage 10 release. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
 | 9 — Final content and quality review | Completed locally. The audit checked academic records, responsive layouts, accessibility basics, navigation, publication controls, and link availability. Included in the Stage 10 release. |
-
 | 10 — Final deployment | Deployed November 29, 2026. GitHub Actions build and deployment passed, and the public site was verified at desktop, tablet, and mobile widths. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
