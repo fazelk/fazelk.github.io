@@ -1,5 +1,5 @@
 <ul class="entry-list dated-list">
 {% for record in include.records %}
-  {% include dated-entry.html date=record.period title=record.institution meta=record.role text=record.notes url=record.url source=record.source %}
+  {% include dated-entry.html date=record.period title=record.institution meta=record.role text=record.notes url=record.url source=record.source appointment=true %}
 {% endfor %}
 </ul>

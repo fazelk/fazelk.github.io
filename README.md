@@ -96,5 +96,15 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 2.2 — Academic introduction | Complete. The homepage uses the approved two-tone academic introduction. |
 | 3 — Projects page visual refinement | Complete. The approved Codify and Mathside visuals are optimized inline images. |
 | 3.1 — Page consistency and academic typography | Implemented locally. Internal pages share a two-tone header and typography, Publications filters use the approved palette, and the homepage and sidebar names use serif small caps. Visual approval is pending before Stage 4. |
+| 3.2 — Premium academic design and mobile refinement | Implemented locally. Navigation uses soft ivory, the mobile header displays the profile photo, and headings and academic labels use consistent uppercase typography. Visual approval is pending before Stage 4. |
+| 4 — AI Tutors & Intelligent Tutoring Systems | Approved. The page connects pedagogical methods, authentic tutor captures, evaluation questions, and related publications. |
+| 5 — NLP Group & Research | Implemented locally. The page traces the group’s NLP foundations and current directions, with documented projects, collaborations, and related publications. Visual approval is pending before Stage 6. |
+| 5.1 — Unified academic section frames | Implemented locally. Internal pages use shared ivory frames for major sections with rose-gray heading bands. Visual approval is pending before Stage 6. |
+| 7 — Teaching | Implemented locally. The course history follows the original teaching archive, with verified course descriptions, documented teaching innovation, and resources in separate frames. |
+| 8 — Remaining academic pages | Implemented locally and awaiting approval. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
+
+| 9 — Final content and quality review | Completed locally. The audit checked academic records, responsive layouts, accessibility basics, navigation, publication controls, and link availability. Deployment approval is pending. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
+
+The latest published build is commit `0c6df76ab306c668932d4fa01b29b678f91e1302`. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46222286237). Stage 3.2 is available on the local preview.

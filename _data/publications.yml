@@ -591,7 +591,7 @@
   category: Conference papers
   status: Published
   venue: FLAIRS-33
-  url: https://www.aaai.org/ocs/index.php/FLAIRS/FLAIRS20/paper/download/18465/17618
+  url: https://cdn.aaai.org/ocs/18465/18465-79405-1-PB.pdf
   sources:
   - https://openalex.org/W3208337653
   - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:RHpTSmoSYBkC
@@ -627,6 +627,17 @@
   - https://openalex.org/W3011050683
   - https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=_yw77_sAAAAJ&pagesize=100&citation_for_view=_yw77_sAAAAJ:R3hNpaxXUhUC
   - https://orcid.org/0000-0002-7022-6238/work/94402547
+- title: Using Computational Linguistics to Explore Patterns and Features to Identify Disease Outbreak Signals in Social Network Data
+  authors:
+  - Fazel Keshtkar
+  - Neelesh Rastogi
+  year: 2019
+  category: Other scholarly contributions
+  status: Poster abstract
+  venue: FLAIRS-32 Poster Abstracts
+  url: https://cdn.aaai.org/ocs/18321/18321-78940-1-PB.pdf
+  project_url: /projects/#public-health-signals-in-social-media
+  research_categories: [healthcare, nlp]
 - title: A multi-modal human robot interaction framework based on cognitive behavioral
     therapy model
   authors:

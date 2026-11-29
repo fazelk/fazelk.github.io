@@ -1,11 +1,20 @@
-<li class="person-row">
-  {% if include.person.photo %}
-    <img src="{{ include.person.photo | relative_url }}" alt="" width="48" height="48" loading="lazy">
-  {% endif %}
-  <div>
-    <h3>{{ include.person.name | escape }}</h3>
-    {% if include.person.role %}<p class="entry-meta">{{ include.person.role | escape }}</p>{% endif %}
-    {% if include.person.detail %}<p>{{ include.person.detail | escape }}</p>{% endif %}
-    {% include page-links.html links=include.person.links %}
+<li class="person-profile">
+  <h3>{{ include.person.name | escape }}</h3>
+  <div class="person-profile-body">
+    {% if include.person.photo %}
+      <img src="{{ include.person.photo | relative_url }}" alt="" width="64" height="64" loading="lazy">
+    {% endif %}
+    <div class="person-profile-details">
+      {% if include.person.role %}<p class="entry-meta">{{ include.person.role | escape }}</p>{% endif %}
+      {% if include.person.detail or include.person.contribution %}
+      <h4>Research &amp; Contributions</h4>
+      <ul class="person-contributions">
+        {% if include.person.detail %}<li>{{ include.person.detail | escape }}</li>{% endif %}
+        {% if include.person.contribution %}<li>{{ include.person.contribution | escape }}</li>{% endif %}
+      </ul>
+      {% endif %}
+      {% if include.person.note %}<p class="entry-meta">{{ include.person.note | escape }}</p>{% endif %}
+      {% include page-links.html links=include.person.links %}
+    </div>
   </div>
 </li>

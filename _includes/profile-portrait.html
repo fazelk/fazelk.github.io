@@ -1,0 +1,5 @@
+{% if site.portrait %}
+  <img class="portrait" src="{{ site.portrait | relative_url }}" width="136" height="136" alt="Fazel Keshtkar">
+{% else %}
+  <div class="portrait portrait-initials" aria-hidden="true">FK</div>
+{% endif %}

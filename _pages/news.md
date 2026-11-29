@@ -12,10 +12,14 @@ headlines:
   October 2, 2024: University AI initiatives
   "2022": FLAIRS-35 program and track leadership
   December 3, 2021: University of Windsor colloquium
+  "May 2021": FLAIRS-34 program leadership
+  "2020": FLAIRS-33 special tracks leadership
 related:
   - {title: Grants, Awards & Recognition, url: /grants-awards/}
   - {title: Professional Service, url: /service/}
 ---
+
+<div class="academic-section" markdown="1">
 
 ## Recent News
 
@@ -30,6 +34,10 @@ related:
   {% endif %}
 {% endfor %}
 </ul>
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Research and Academic Updates
 
@@ -51,8 +59,14 @@ related:
 {% unless current_year == latest_year %}</ul>{% endunless %}
 </div>
 
+</div>
+
+<div class="academic-section" markdown="1">
+
 ## News Archive
 
 [Earlier announcements in the original news archive](https://sites.google.com/view/fazel/previous_news)
+
+</div>
 
 {% include related-pages.html %}

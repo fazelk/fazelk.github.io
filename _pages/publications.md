@@ -49,6 +49,7 @@ related:
     <button type="reset">Clear filters</button>
   </form>
   {% include recent-publications.html %}
+  <section class="academic-section" aria-labelledby="bibliography">
   <h2 id="bibliography">All Publications</h2>
   <span id="all-publications"></span>
   <p class="entry-meta" role="status" data-publication-status></p>
@@ -64,14 +65,21 @@ related:
     </section>
   {% endfor %}
   </div>
+  </section>
 </div>
 
 <script src="{{ '/assets/publication-filters.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
 <span id="publication-indexes-and-citation-metrics"></span>
 
+<div class="academic-section" markdown="1">
+
 ## Academic Profiles
 
 {% include academic-profiles.html %}
+
+[Original publications archive](https://sites.google.com/view/fazel/publications)
+
+</div>
 
 {% include related-pages.html %}

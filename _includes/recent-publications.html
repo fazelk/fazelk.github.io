@@ -1,7 +1,7 @@
 {% assign recent_limit = include.limit | default: 5 %}
 {% assign recent_count = 0 %}
 {% assign recent_papers = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
-<section class="recent-publications" aria-labelledby="recent-publications">
+<section class="recent-publications academic-section" aria-labelledby="recent-publications">
   <h2 id="recent-publications">{{ include.title | default: "Recent Publications" | escape }}</h2>
   <ul class="bibliography-list">
     {% for recent_year in recent_papers %}

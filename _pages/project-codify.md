@@ -26,7 +26,11 @@ related:
   - {title: Research community, url: /people/}
 ---
 
+<div class="academic-section" markdown="1">
+
 ## Overview
 
 {% assign codify = site.data.projects | where: 'title', 'Codify AI and adaptive AI tutoring' | first %}
 {{ codify.summary }}
+
+</div>

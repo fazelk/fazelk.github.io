@@ -11,6 +11,8 @@ related:
   - {title: Grants and awards, url: /grants-awards/}
 ---
 
+<div class="academic-section" markdown="1">
+
 ## Current Research Projects
 
 The current portfolio includes active and developing AI tutoring projects and documented graduate research.
@@ -23,6 +25,10 @@ The current portfolio includes active and developing AI tutoring projects and do
 {% endfor %}
 </ul>
 
+</div>
+
+<div class="academic-section" markdown="1">
+
 ## Previous Research Projects
 
 <ul class="entry-list project-list project-list-previous">
@@ -34,5 +40,7 @@ The current portfolio includes active and developing AI tutoring projects and do
 </ul>
 
 [Historical NLP Group projects and publications](https://sites.google.com/view/fazel/nlp-group-research)
+
+</div>
 
 {% include related-pages.html %}

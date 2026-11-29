@@ -18,28 +18,27 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.short_title | escape }}</a>
+      <a class="wordmark" href="{{ '/' | relative_url }}">
+        <span class="mobile-portrait" aria-hidden="true">{% include profile-portrait.html %}</span>
+        {{ site.short_title | escape }}
+      </a>
       <nav class="desktop-nav" aria-label="Main navigation">
         {% include primary-links.html %}
       </nav>
       <details class="mobile-menu">
         <summary>Menu</summary>
         <div class="mobile-panel">
-          <nav aria-label="Main navigation">{% include primary-links.html %}</nav>
-          <nav aria-label="Profile sections">{% include section-links.html %}</nav>
           {% include profile-identity.html %}
           {% include academic-profiles.html %}
+          <nav class="mobile-primary" aria-label="Main navigation">{% include primary-links.html %}</nav>
+          <nav class="section-nav" aria-label="Profile sections">{% include section-links.html %}</nav>
         </div>
       </details>
     </div>
   </header>
   <div class="workspace">
     <aside class="profile">
-      {% if site.portrait %}
-        <img class="portrait" src="{{ site.portrait | relative_url }}" width="136" height="136" alt="Fazel Keshtkar">
-      {% else %}
-        <div class="portrait portrait-initials" aria-hidden="true">FK</div>
-      {% endif %}
+      {% include profile-portrait.html %}
       {% include profile-identity.html %}
       {% include academic-profiles.html %}
       <nav class="section-nav" aria-label="Profile sections">{% include section-links.html %}</nav>

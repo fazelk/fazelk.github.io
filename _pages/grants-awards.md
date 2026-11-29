@@ -10,6 +10,8 @@ related:
   - {title: Academic Leadership, url: /academic-leadership/}
 ---
 
+<div class="academic-section" markdown="1">
+
 ## Academic Awards & Fellowships
 
 <ul class="entry-list">
@@ -25,6 +27,10 @@ related:
 {% endfor %}
 </ul>
 
+</div>
+
+<div class="academic-section" markdown="1">
+
 ## Research Grants & Funding
 
 <ul class="entry-list">
@@ -32,7 +38,7 @@ related:
 {% for item in grants %}
   <li>
     <h3>{{ item.title | escape }}</h3>
-    <p class="entry-meta">{{ item.sponsor | escape }}{% if item.period %} · {{ item.period | escape }}{% endif %}</p>
+    <p class="entry-meta">{{ item.sponsor | escape }}{% if item.period %} · {{ item.period | escape }}{% endif %}{% if item.amount %} · {{ item.amount | escape }}{% endif %}</p>
     <p><cite>{{ item.project_title | escape }}</cite></p>
     <p>{{ item.detail | escape }}</p>
     <p><a href="{{ item.url | escape }}">{{ item.source_label | escape }}</a></p>
@@ -43,6 +49,10 @@ related:
 ### Proposal Activity
 
 The [original academic biography](https://sites.google.com/view/fazel/bio) describes planned NSF proposals under the RITEL and CISE core programs. Submission and award status remain unconfirmed.
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Professional Recognition
 
@@ -62,5 +72,7 @@ The [original academic biography](https://sites.google.com/view/fazel/bio) descr
 </ul>
 
 [University research and academic announcements]({{ '/news/' | relative_url }})
+
+</div>
 
 {% include related-pages.html %}

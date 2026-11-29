@@ -1,5 +1,5 @@
 {% if page.related.size > 0 %}
-<nav class="related-pages" aria-label="{{ include.title | default: 'Related pages' | escape }}">
+<nav class="related-pages academic-section" aria-label="{{ include.title | default: 'Related pages' | escape }}">
   <h2>{{ include.title | default: 'Related pages' | escape }}</h2>
   {% include page-links.html links=page.related %}
 </nav>

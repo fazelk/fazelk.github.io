@@ -25,7 +25,7 @@ appointments:
     role: Assistant Professor
   - institution: University of Memphis
     period: 2011–2013
-    role: Research Scientist Fellow, Institute for Intelligent Systems
+    role: Research Scientist, Institute for Intelligent Systems
 related:
   - {title: Biography & Contact, url: /biography-contact/}
   - {title: Research projects, url: /projects/}
@@ -35,9 +35,15 @@ related:
 <p><a class="cv-download" href="{{ site.approved_cv_pdf | relative_url }}" download>Download CV (PDF)</a></p>
 {% endif %}
 
+<div class="academic-section" markdown="1">
+
 ## Academic Appointments
 
 {% include appointment-list.html records=page.appointments %}
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Education
 
@@ -67,7 +73,7 @@ related:
   </li>
 </ul>
 
-### Postdoctoral Research Mentorship
+### Research Mentorship
 
 <ul class="entry-list dated-list">
   <li>
@@ -75,12 +81,16 @@ related:
     <div>
       <h3>Institute for Intelligent Systems</h3>
       <p class="entry-meta">University of Memphis</p>
-      <p><strong>Research mentor</strong> Dr. Art Graesser<br>
-        <small><a href="https://www.memphis.edu/psychology/people/faculty/graesser.php" target="_blank" rel="noopener" aria-label="Art Graesser, University of Memphis faculty profile (opens in a new tab)">University of Memphis faculty profile</a></small>
+      <p><strong>Research advisor</strong> Dr. Arthur C. Graesser<br>
+        <small><a href="https://www.memphis.edu/psychology/people/faculty/graesser.php" target="_blank" rel="noopener" aria-label="Arthur C. Graesser, University of Memphis faculty profile (opens in a new tab)">University of Memphis faculty profile</a></small>
       </p>
     </div>
   </li>
 </ul>
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Research Interests
 
@@ -88,15 +98,27 @@ related:
 
 <span id="academic-leadership-and-service"></span>
 
+</div>
+
+<div class="academic-section" markdown="1">
+
 ## Academic Leadership
 
-- Program Director, M.S. in Computer Science and M.S. in Artificial Intelligence & Data Science, St. John’s University.
-- Former Program Director, B.S. in Information Technology, St. John’s University.
+- Program Director, M.S. in Computer Science and M.S. in Artificial Intelligence & Data Science, St. John’s University (2025–present).
+- Former Program Director, B.S. in Information Technology, St. John’s University (2024–2025).
 - [Academic Leadership]({{ '/academic-leadership/' | relative_url }})
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Publications
 
 [Recent publications and complete bibliography]({{ '/publications/' | relative_url }})
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Grants & Awards
 {: #grants--awards}
@@ -106,6 +128,10 @@ related:
 {% endfor %}
 
 [View All Grants & Awards]({{ '/grants-awards/' | relative_url }})
+
+</div>
+
+<div class="academic-section" markdown="1">
 
 ## Professional Service
 
@@ -118,6 +144,10 @@ related:
 
 [Professional Service]({{ '/service/' | relative_url }}) · [Invited Talks & Workshops]({{ '/service/' | relative_url }}#talks-and-workshops)
 
+</div>
+
+<div class="academic-section" markdown="1">
+
 ## Teaching & Mentoring
 
 - **Graduate thesis supervision** <span class="entry-meta">· St. John’s University · Programming tutor evaluation and multi-agent conversational analytics</span>
@@ -126,6 +156,8 @@ related:
 - **Machine Learning (graduate)** <span class="entry-meta">· St. John’s University · Spring 2020</span>
 - **Advanced Data Structures and Algorithms (undergraduate)** <span class="entry-meta">· St. John’s University · Spring 2020</span>
 
-[Teaching]({{ '/teaching/' | relative_url }}) · [People & Research Mentoring]({{ '/people/' | relative_url }})
+[Teaching]({{ '/teaching/' | relative_url }}) · [People & Research Mentoring]({{ '/people/' | relative_url }}) · [AI Tutors & ITS]({{ '/research/ai-tutors/' | relative_url }})
+
+</div>
 
 {% include related-pages.html %}

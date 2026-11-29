@@ -1,8 +1,8 @@
 <li>
   {% if include.date %}<span class="entry-meta">{{ include.date | escape }}</span>{% else %}<span aria-hidden="true"></span>{% endif %}
   <div>
-    <h3>{{ include.title | escape }}</h3>
-    {% if include.meta %}<p class="entry-meta">{{ include.meta | escape }}</p>{% endif %}
+    <h3{% if include.appointment %} class="institution-name"{% endif %}>{{ include.title | escape }}</h3>
+    {% if include.meta %}<p class="entry-meta{% if include.appointment %} academic-label{% endif %}">{{ include.meta | escape }}</p>{% endif %}
     {% if include.text %}<p>{{ include.text | escape }}</p>{% endif %}
     {% if include.url %}<p><a href="{{ include.url | escape }}">{{ include.source | default: 'Source' | escape }}</a></p>{% endif %}
   </div>

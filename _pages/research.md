@@ -16,7 +16,7 @@ related:
 
 <span id="research-areas"></span>
 
-<section class="research-area research-focus" id="ai-in-education--intelligent-tutoring-systems-its" aria-labelledby="ai-in-education--intelligent-tutoring-systems-its-title">
+<section class="research-area research-focus academic-section" id="ai-in-education--intelligent-tutoring-systems-its" aria-labelledby="ai-in-education--intelligent-tutoring-systems-its-title">
   <p class="research-kicker">Current Research Focus</p>
   <h2 class="research-area-title" id="ai-in-education--intelligent-tutoring-systems-its-title">AI in Education &amp; Intelligent Tutoring Systems</h2>
   <div class="research-area-intro">
@@ -60,7 +60,7 @@ related:
   </details>
 </section>
 
-<section class="research-directions" aria-labelledby="research-directions">
+<section class="research-directions academic-section" aria-labelledby="research-directions">
   <h2 id="research-directions">Research Directions</h2>
   <p class="research-subtitle">Exploring the foundations and applications of intelligent systems.</p>
   <ul class="research-areas">
@@ -220,4 +220,4 @@ related:
 
 {% include recent-publications.html limit=3 topic="ai-tutors" %}
 
-{% include related-pages.html title="Explore My Research" %}
+{% include related-pages.html title="Explore Related Research" %}
