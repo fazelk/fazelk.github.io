@@ -38,6 +38,9 @@ academic_profiles:
   - name: ResearchGate
     url: https://www.researchgate.net/profile/Fazel-Keshtkar
     icon: researchgate
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/fazelk
+    icon: linkedin
 research_interests:
   - Artificial Intelligence
   - Large Language Models and NLP
