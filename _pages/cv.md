@@ -57,7 +57,7 @@ related:
         <a href="https://ruor.uottawa.ca/items/abbb8b22-e1d0-4abf-ad18-c60f53e1cb66" target="_blank" rel="noopener" aria-label="A Computational Approach to the Analysis and Generation of Emotion in Text (opens in a new tab)"><cite>A Computational Approach to the Analysis and Generation of Emotion in Text</cite></a>
       </p>
       <p><strong>Advisor</strong> Dr. Diana Inkpen<br>
-        <small><a href="https://www.uottawa.ca/faculty-engineering/school-electrical-engineering-computer-science/directory/diana-inkpen" target="_blank" rel="noopener" aria-label="Diana Inkpen, University of Ottawa faculty profile (opens in a new tab)">University of Ottawa faculty profile</a></small>
+        <small><a href="https://www.site.uottawa.ca/~diana/" target="_blank" rel="noopener" aria-label="Diana Inkpen, University of Ottawa academic website (opens in a new tab)">University of Ottawa academic website</a></small>
       </p>
     </div>
   </li>
