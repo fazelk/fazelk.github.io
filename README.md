@@ -114,6 +114,7 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 10 — Final deployment | Deployed November 29, 2026. GitHub Actions build and deployment passed, and the public site was verified at desktop, tablet, and mobile widths. |
 | 11 — SEO & academic discoverability | Deployed in Stage 12. Canonical URLs, page and social metadata, academic structured data, sitemap, and crawler rules are live. |
 | 12 — Google Search Console verification | Deployed November 29, 2026. The live homepage verification tag, sitemap, and robots file were confirmed. Search Console property verification and sitemap submission remain pending. |
+| Website-wide navigation QR code | Implemented locally and awaiting approval. The shared header displays a locally generated SVG that encodes the permanent homepage URL. The production build, responsive placement, and decoding from rendered previews passed. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
 
