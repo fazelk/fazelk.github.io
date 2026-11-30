@@ -27,7 +27,7 @@ analytics:
   measurement_id: G-22H6ZH03MK
   stream_name: Academic Website
   production_origin: https://fazelk.github.io
-  enabled: false
+  enabled: true
 kramdown:
   input: Kramdown
 academic_profiles:
