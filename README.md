@@ -27,6 +27,16 @@ This local Jekyll site uses the [Academic Pages](https://github.com/academicpage
 | Projects | `_pages/projects.md` | `/projects/` |
 | Teaching | `_pages/teaching.md` | `/teaching/` |
 | CV | `_pages/cv.md` | `/cv/` |
+| About & Contact | `_pages/biography-contact.md` | `/biography-contact/` |
+| AI Tutors & ITS | `_pages/ai-tutors.md` | `/research/ai-tutors/` |
+| NLP Group & Research | `_pages/nlp-group.md` | `/nlp-group-research/` |
+| People | `_pages/people.md` | `/people/` |
+| Academic Leadership | `_pages/academic-leadership.md` | `/academic-leadership/` |
+| Grants & Awards | `_pages/grants-awards.md` | `/grants-awards/` |
+| Professional Service | `_pages/professional-service.md` | `/service/` |
+| News | `_pages/news.md` | `/news/` |
+| Resources | `_pages/resources.md` | `/resources/` |
+| Codify project detail | `_pages/project-codify.md` | `/projects/codify/` |
 
 ## Local development
 
@@ -45,7 +55,7 @@ Open <http://127.0.0.1:4000/>. Press **Control+C** in the terminal running Jekyl
 
 1. Pull the latest version with `git pull --ff-only`.
 2. Edit the relevant Markdown or data file in VS Code and check the local preview.
-3. Review the changes in **Source Control**, stage the intended files, commit, and push to `master`. From the terminal, use `git add <files>`, `git commit -m "Describe the update"`, and `git push`.
+3. Run `JEKYLL_ENV=production bundle exec jekyll build`. Review the changes in **Source Control**, stage the intended files, commit, and push to `master`. From the terminal, use `git add <files>`, `git commit -m "Describe the update"`, and `git push`.
 4. Check the [Actions run](https://github.com/fazelk/fazelk.github.io/actions) and open the [public site](https://fazelk.github.io/) when deployment finishes.
 
 GitHub Actions builds the site with Jekyll and publishes the generated files through GitHub Pages. Local editor settings, review notes, and build output stay outside version control.
@@ -53,16 +63,15 @@ GitHub Actions builds the site with Jekyll and publishes the generated files thr
 ## Maintenance and verification
 
 - Update page text in the Markdown files above. Keep existing `permalink` values and heading IDs if existing links should continue to work. When adding or renaming navigation entries, check their destinations in `_data/navigation.yml`.
-- Edit academic profile names and URLs under `academic_profiles` in `_config.yml`. The sidebar, mobile menu, and Publications page use that list. The matching platform icons in `assets/icons/` come from [Simple Icons](https://simpleicons.org/).
+- Edit academic profile names and URLs under `academic_profiles` in `_config.yml`. The sidebar, mobile menu, About & Contact, and Publications use that list. The matching local platform icons are in `assets/icons/`.
 - Edit the shared title, affiliation, and contact link in `_includes/profile-identity.html`. Edit the research summary and portrait path in `_config.yml`, and the home hero in `_layouts/academic.html`.
-- Refresh the browser after editing. Restart the Jekyll server after changing `_config.yml`. Use `bundle _2.4.22_ exec jekyll build` from the project directory to verify a standalone build.
+- Refresh the browser after editing. Restart the Jekyll server after changing `_config.yml`. Run the production build from the project directory to verify the published metadata, sitemap, and crawler rules.
 - The fixed header and left sidebar stay in place on desktop. The main content and sidebar scroll independently when needed. At 64rem wide and below, the fixed header offers the page links, profile identity, and academic links through the Menu control. The page scrolls normally.
 
 ## Research organization and theme
 
-- The sidebar uses the broad research description from `research_interests` in `_config.yml`. The biography and research statement live in `_pages/home.md`. Keep detailed topics on `_pages/research.md`, which contains five sections for AI and machine learning, NLP, generative AI and LLMs, affective computing and human-centered AI, and AI in education and intelligent tutoring.
-- The palette is defined in `:root` in `assets/css/academic.css`. Academic Red (`#C8102E`) sets the header and primary accents, with Deep Red (`#A30D25`) for hover. The page uses Light Gray (`#F5F5F5`), the sidebar uses Soft Gray (`#EBEBEB`), and content uses white. Shared layout and mobile menu markup live in `_layouts/academic.html`. The new `_includes/profile-identity.html` serves both the desktop sidebar and mobile menu.
-- Task 03 verification covered all six routes at 1280, 820, and 390 CSS pixels wide. At a desktop viewport 420 pixels tall, the sidebar scrolled to its Contact link while the main pane scrolled separately to the homepage section. Browser and device coverage is limited to these viewport checks in the in-app browser.
+- The sidebar uses the broad research description from `research_interests` in `_config.yml`. The biography lives in `_pages/biography-contact.md`. Maintain detailed topics and the research introduction in `_pages/research.md`. The homepage highlights draw from `_data/news.yml`.
+- The palette is defined in `:root` in `assets/css/academic.css`. Academic Red and Deep Academic Red provide the accents. Soft ivory and rose-gray define the header and section surfaces. Shared layout and mobile menu markup live in `_layouts/academic.html`. The desktop sidebar and mobile menu share `_includes/profile-identity.html`.
 
 ## Task 04 navigation
 
@@ -103,19 +112,30 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 | 2.1 — Recent Highlights refinement | Complete. The two lower frames align and use matching rose-gray headings. |
 | 2.2 — Academic introduction | Complete. The homepage uses the approved two-tone academic introduction. |
 | 3 — Projects page visual refinement | Complete. The approved Codify and Mathside visuals are optimized inline images. |
-| 3.1 — Page consistency and academic typography | Implemented locally. Internal pages share a two-tone header and typography, Publications filters use the approved palette, and the homepage and sidebar names use serif small caps. Visual approval is pending before Stage 4. |
-| 3.2 — Premium academic design and mobile refinement | Implemented locally. Navigation uses soft ivory, the mobile header displays the profile photo, and headings and academic labels use consistent uppercase typography. Visual approval is pending before Stage 4. |
-| 4 — AI Tutors & Intelligent Tutoring Systems | Approved. The page connects pedagogical methods, authentic tutor captures, evaluation questions, and related publications. |
-| 5 — NLP Group & Research | Implemented locally. The page traces the group’s NLP foundations and current directions, with documented projects, collaborations, and related publications. Visual approval is pending before Stage 6. |
-| 5.1 — Unified academic section frames | Implemented locally. Internal pages use shared ivory frames for major sections with rose-gray heading bands. Visual approval is pending before Stage 6. |
-| 7 — Teaching | Implemented locally. The course history follows the original teaching archive, with verified course descriptions, documented teaching innovation, and resources in separate frames. |
-| 8 — Remaining academic pages | Included in the Stage 10 release. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
-| 9 — Final content and quality review | Completed locally. The audit checked academic records, responsive layouts, accessibility basics, navigation, publication controls, and link availability. Included in the Stage 10 release. |
+| 3.1 — Page consistency and academic typography | Complete. Internal pages share two-tone headers and typography. Publications filters use the approved palette, and the homepage and sidebar names use serif small caps. |
+| 3.2 — Premium academic design and mobile refinement | Complete. Navigation uses soft ivory, the mobile header displays the profile photo, and headings and academic labels use consistent uppercase typography. |
+| 4 — AI Tutors & Intelligent Tutoring Systems | Complete. The page connects pedagogical methods, authentic tutor captures, evaluation questions, and related publications. |
+| 5 — NLP Group & Research | Complete. The page traces the group’s NLP foundations and current directions, with documented projects, collaborations, and related publications. |
+| 5.1 — Unified academic section frames | Complete. Internal pages use shared ivory frames for major sections with rose-gray heading bands. |
+| 7 — Teaching | Complete. The course history follows the original teaching archive, with verified course descriptions, documented teaching innovation, and resources in separate frames. |
+| 8 — Remaining academic pages | Complete in Stage 10. About and Contact, Academic Leadership, Grants & Awards, Professional Service, CV, Publications, News, and Resources were reviewed. Verified historical material and resource links were restored within the existing section frames. |
+| 9 — Final content and quality review | Complete in Stage 10. The audit checked academic records, responsive layouts, accessibility basics, navigation, publication controls, and link availability. |
 | 10 — Final deployment | Deployed November 29, 2026. GitHub Actions build and deployment passed, and the public site was verified at desktop, tablet, and mobile widths. |
 | 11 — SEO & academic discoverability | Deployed in Stage 12. Canonical URLs, page and social metadata, academic structured data, sitemap, and crawler rules are live. |
-| 12 — Google Search Console verification | Deployed November 29, 2026. The live homepage verification tag, sitemap, and robots file were confirmed. Search Console property verification and sitemap submission remain pending. |
+| 12 — Google Search Console readiness | Complete on the website. The live homepage verification tag, sitemap, and robots file were confirmed. Account-side status is listed below. |
 | Website-wide navigation QR code | Complete. Deployed November 30, 2026 from website commit `49da58ca40ceec9a10c7f7cfb1ab0b008ae2c306`. The live QR was verified on desktop, tablet, and mobile and decodes to the permanent homepage. [Successful GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46435458051). |
 | 13 — Search visibility monitoring | Complete. Google Analytics, the consent interface, and the proposed visitor counter were removed. Google Search Console is the sole tool for monitoring search visibility. |
+| Final QA and closure | Complete December 1, 2026. Live website verified. Routine maintenance began. |
+
+## Maintenance handoff
+
+The approved [live site](https://fazelk.github.io/) was checked on December 1, 2026, at 1440, 768, and 390 CSS pixels. All 16 sitemap URLs rendered, local images loaded, internal links and anchors resolved, and the navigation QR decoded to the homepage. Publication search, combined filters, grouping, and reset passed. The verification tag, canonical URLs, sitemap, and robots file remained live. The site made no visitor-tracking requests.
+
+- **Search Console:** Account-side ownership verification, sitemap submission, and any homepage indexing request could not be independently confirmed. Check the account under **Sitemaps** and **URL Inspection** when convenient.
+- **External links:** Some publisher PDFs and professional networks challenged or blocked automated requests. Their destinations did not return confirmed missing pages in the audit. Check them manually when updating the relevant records.
+- **Academic records:** If documentation becomes available, review the official Break Through Tech and Research Award details, the M.Sc. thesis record, and the current status of student and alumni entries. Keep unresolved source notes in the local migration audit.
+- **Hosting maintenance:** The latest Pages workflow completed with a Node.js deprecation warning from GitHub Actions. Review upstream action updates during routine maintenance.
+
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
 
