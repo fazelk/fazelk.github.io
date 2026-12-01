@@ -94,17 +94,6 @@ Stage B2 uses the existing academic layout and adds page-scoped styles through `
 - Choose **HTML tag** verification. Copy only the tag’s `content` value into `google_site_verification` in `_config.yml`. Deploy the approved build, then select **Verify**. Keep the verification value in place.
 - Confirm that `https://fazelk.github.io/sitemap.xml` opens publicly. In Search Console, select **Sitemaps** and submit `sitemap.xml`. Use **URL Inspection** to check the homepage and other priority pages. [Ownership verification](https://support.google.com/webmasters/answer/9008080) · [Sitemap submission](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
 
-## Google Analytics 4
-
-Stage 13 uses the **Academic Website** web stream with measurement ID `G-22H6ZH03MK`. The site loads the direct Google tag only on the public origin after a visitor opts in. The stream owner confirmed Enhanced measurement is off, email redaction is on, and Google signals is off. The `analytics.enabled` setting in `_config.yml` controls activation.
-
-1. In Google Analytics, open **Admin → Data streams → Academic Website**. Confirm the website URL and measurement ID, and turn **Enhanced measurement** off. This prevents automatic site search, form, outbound click, and history-change events. The site sends its own page-view event.
-2. In the same stream, open **Redact data**. Enable email redaction and add any sensitive query parameter names known to the property. The site skips URLs with queries or fragments and supplies the canonical page URL and an empty referrer.
-3. In **Admin → Data collection**, confirm Google signals is off. Keep Google Ads destinations and personalized advertising off for this stream.
-4. To verify collection on the live site, open **Privacy & analytics**, select **Allow analytics**, and load another clean page URL. Verify a `page_view` in **Reports → Realtime**. Record the result before marking Stage 13 complete.
-
-[Enhanced measurement](https://support.google.com/analytics/answer/9216061) · [Data redaction](https://support.google.com/analytics/answer/13544947) · [Realtime](https://support.google.com/analytics/answer/9271392)
-
 ## Our Development Roadmap
 
 | Stage | Status |
@@ -126,7 +115,7 @@ Stage 13 uses the **Academic Website** web stream with measurement ID `G-22H6ZH0
 | 11 — SEO & academic discoverability | Deployed in Stage 12. Canonical URLs, page and social metadata, academic structured data, sitemap, and crawler rules are live. |
 | 12 — Google Search Console verification | Deployed November 29, 2026. The live homepage verification tag, sitemap, and robots file were confirmed. Search Console property verification and sitemap submission remain pending. |
 | Website-wide navigation QR code | Complete. Deployed November 30, 2026 from website commit `49da58ca40ceec9a10c7f7cfb1ab0b008ae2c306`. The live QR was verified on desktop, tablet, and mobile and decodes to the permanent homepage. [Successful GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46435458051). |
-| 13 — Google Analytics 4 | Integration deployed November 30, 2026 in website commit `2a2260d`. Production activation succeeded on November 30, 2026 in website commit `2684817`. Google accepted a consented homepage page view. Realtime dashboard verification remains pending. [Activation deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46442140203). [Successful GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46439150259). |
+| 13 — Search visibility monitoring | Complete. Google Analytics, the consent interface, and the proposed visitor counter were removed. Google Search Console is the sole tool for monitoring search visibility. |
 
 GitHub Pages deployed successfully from `master`. The approved website release is commit `655dba80bccb26157aff6d7c3be6dbfc19336f99`. The live pages and updated assets were verified against the production build. [GitHub Actions deployment](https://github.com/fazelk/fazelk.github.io/actions/runs/46221078772).
 

@@ -23,11 +23,6 @@ academic_identity:
     name: St. John’s University
     url: https://www.stjohns.edu/
 google_site_verification: "78Gr3rTKRkWW_Cd1Ws3DFDMqKUw4yYCATXMov6r-p3c"
-analytics:
-  measurement_id: G-22H6ZH03MK
-  stream_name: Academic Website
-  production_origin: https://fazelk.github.io
-  enabled: true
 kramdown:
   input: Kramdown
 academic_profiles:
